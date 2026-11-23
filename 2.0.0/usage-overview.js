@@ -54,7 +54,8 @@ var usage_overview =
       [ "Excluding Log Output", "filters.html#excluding-log-output", null ],
       [ "Runtime Configuration", "filters.html#configure-filter", [
         [ "Using MDC Values", "filters.html#map-filter", null ],
-        [ "Using the Request Location", "filters.html#location-info-filter", null ]
+        [ "Using the Request Location", "filters.html#location-info-filter", null ],
+        [ "Limiting the Rate of Log Output", "filters.html#burst-filter", null ]
       ] ]
     ] ],
     [ "Extending Log4cxx", "extending-log4cxx.html", null ],

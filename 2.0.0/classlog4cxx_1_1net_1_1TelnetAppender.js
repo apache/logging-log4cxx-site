@@ -2,7 +2,7 @@ var classlog4cxx_1_1net_1_1TelnetAppender =
 [
     [ "TelnetAppender", "classlog4cxx_1_1net_1_1TelnetAppender.html#adcd56b31340ae54f0d00b95319bc6ad0", null ],
     [ "~TelnetAppender", "classlog4cxx_1_1net_1_1TelnetAppender.html#a4c4a06a26d4b895f0a063d621ef87820", null ],
-    [ "activateOptions", "classlog4cxx_1_1net_1_1TelnetAppender.html#ad0c5dd55d6bbef3bf7dc381d5f177242", null ],
+    [ "activateOptions", "classlog4cxx_1_1net_1_1TelnetAppender.html#ae2a1c0a9725309f7f1a61bd3f14d7880", null ],
     [ "activateOptions", "classlog4cxx_1_1net_1_1TelnetAppender.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "append", "classlog4cxx_1_1net_1_1TelnetAppender.html#a884523f31736e419b080f5f830527f99", null ],
     [ "getEncoding", "classlog4cxx_1_1net_1_1TelnetAppender.html#a853c8d0ee86219d7cd91822b64acc702", null ],

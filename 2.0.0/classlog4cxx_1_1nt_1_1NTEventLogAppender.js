@@ -5,7 +5,7 @@ var classlog4cxx_1_1nt_1_1NTEventLogAppender =
     [ "NTEventLogAppender", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#ae0935942b7116ede09d5686692def109", null ],
     [ "NTEventLogAppender", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#aee5423ebf52236d96d7288e712476ecf", null ],
     [ "~NTEventLogAppender", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#a9feeaa23b1c28b5713bac53392a72083", null ],
-    [ "activateOptions", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#a145aeccacac6ff3c1716f65162944112", null ],
+    [ "activateOptions", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#aaa148af6801e9ff2376ab7b7071d8d33", null ],
     [ "activateOptions", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "addRegistryInfo", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#ad56314ef108282e4afec48a038e5b0cc", null ],
     [ "append", "classlog4cxx_1_1nt_1_1NTEventLogAppender.html#ae2c6f3e3d3e107415577cefb9c930a52", null ],

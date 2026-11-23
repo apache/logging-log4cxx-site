@@ -168,8 +168,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('custom-appende
 <div class="line">        <span class="comment">// This gets called whenever there is a valid event for our appender.</span></div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    <span class="keywordtype">void</span> activateOptions()<span class="keyword"> override </span>{</div>
+<div class="line">    <span class="keywordtype">bool</span> activateOptions()<span class="keyword"> override </span>{</div>
 <div class="line">        <span class="comment">// Given all of our options, do something useful(e.g. open a file)</span></div>
+<div class="line">        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line">    }</div>
 <div class="line"> </div>
 <div class="line">    <span class="keywordtype">void</span> setOption(<span class="keyword">const</span> <a id="_a7" name="_a7"></a><a class="code hl_typedef" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">log4cxx::LogString</a>&amp; option, <span class="keyword">const</span> <a class="code hl_typedef" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">log4cxx::LogString</a>&amp; value)<span class="keyword"> override </span>{</div>

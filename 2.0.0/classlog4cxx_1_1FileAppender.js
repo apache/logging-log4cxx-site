@@ -4,7 +4,7 @@ var classlog4cxx_1_1FileAppender =
     [ "FileAppender", "classlog4cxx_1_1FileAppender.html#aafa1b494d72c4a565d138777808c240e", null ],
     [ "~FileAppender", "classlog4cxx_1_1FileAppender.html#a2c041297b0ebdacb6588adb2e23f237a", null ],
     [ "FileAppender", "classlog4cxx_1_1FileAppender.html#ab456981ef85387b57aa1a1c463e4b05f", null ],
-    [ "activateOptions", "classlog4cxx_1_1FileAppender.html#a77fe8f4e7e45384885e4db9ed9067e2f", null ],
+    [ "activateOptions", "classlog4cxx_1_1FileAppender.html#a1e1db93b80e9f2fd100229c4bb0e3dbf", null ],
     [ "getAppend", "classlog4cxx_1_1FileAppender.html#ad3cee8618fe99f0381b5db9fb2e3ed1e", null ],
     [ "getBufferedIO", "classlog4cxx_1_1FileAppender.html#ab80f095f6ef9fab69ab7194199d5d918", null ],
     [ "getBufferedSeconds", "classlog4cxx_1_1FileAppender.html#ac2798ee15b4f3a2db214d1d71db76cbe", null ],

@@ -156,8 +156,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afa6351dfb71749765d253844e6eec83b" id="r_afa6351dfb71749765d253844e6eec83b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afa6351dfb71749765d253844e6eec83b">~SMTPAppender</a> ()</td></tr>
 <tr class="memitem:abc7cf7c6dba6688f349ed76228731457" id="r_abc7cf7c6dba6688f349ed76228731457"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abc7cf7c6dba6688f349ed76228731457">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:abc7cf7c6dba6688f349ed76228731457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.        <br /></td></tr>
-<tr class="memitem:aee713733c5824f29797946be822a6600" id="r_aee713733c5824f29797946be822a6600"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aee713733c5824f29797946be822a6600">activateOptions</a> () override</td></tr>
-<tr class="memdesc:aee713733c5824f29797946be822a6600"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.        <br /></td></tr>
+<tr class="memitem:a6505577a9d3999364c463592052b73a7" id="r_a6505577a9d3999364c463592052b73a7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6505577a9d3999364c463592052b73a7">activateOptions</a> () override</td></tr>
+<tr class="memdesc:a6505577a9d3999364c463592052b73a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.        <br /></td></tr>
 <tr class="memitem:a8b9120e5ab994c4b42779427b1dd823d" id="r_a8b9120e5ab994c4b42779427b1dd823d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8b9120e5ab994c4b42779427b1dd823d">append</a> (const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a> &amp;event) override</td></tr>
 <tr class="memdesc:a8b9120e5ab994c4b42779427b1dd823d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform <a class="el" href="classlog4cxx_1_1net_1_1SMTPAppender.html" title="Send an e-mail when a specific logging event occurs, typically when an ERROR level logging event is s...">SMTPAppender</a> specific appending actions, mainly adding the event to a cyclic buffer and checking if the event triggers an e-mail to be sent.  <br /></td></tr>
 <tr class="memitem:a608fe6a83e30c286d7457c4842b531fb" id="r_a608fe6a83e30c286d7457c4842b531fb"><td class="memItemLeft"><a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a>&#160;</td><td class="memItemRight"><a class="el" href="#a608fe6a83e30c286d7457c4842b531fb">getTo</a> () const</td></tr>
@@ -376,8 +376,8 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="aee713733c5824f29797946be822a6600" name="aee713733c5824f29797946be822a6600"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee713733c5824f29797946be822a6600">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
+<a id="a6505577a9d3999364c463592052b73a7" name="a6505577a9d3999364c463592052b73a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6505577a9d3999364c463592052b73a7">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -386,7 +386,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::net::SMTPAppender::activateOptions </td>
+          <td class="memname">bool log4cxx::net::SMTPAppender::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -412,7 +412,7 @@ a non-ascii character is detected where not permitted </li>
 </ul>
 <p>. </p>
 
-<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a59bad7bedbefa125889471a26068acd0">log4cxx::AppenderSkeleton</a>.</p>
+<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a61d79c13e4e4072400345dd328ac5255">log4cxx::AppenderSkeleton</a>.</p>
 
 </div>
 </div>
@@ -423,7 +423,7 @@ a non-ascii character is detected where not permitted </li>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler::activateOptions</a> </td>
+          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler::activateOptions</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -431,7 +431,7 @@ a non-ascii character is detected where not permitted </li>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000041">Deprecated</a></b></dt><dd>This function is deprecated and will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#aee713733c5824f29797946be822a6600" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a6505577a9d3999364c463592052b73a7" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
 
 </div>
 </div>

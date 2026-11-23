@@ -152,8 +152,8 @@ Inheritance diagram for log4cxx::rolling::RollingPolicyBase:</div>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a98afc4556255994004930fb0de1c61f4" id="r_a98afc4556255994004930fb0de1c61f4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a98afc4556255994004930fb0de1c61f4">RollingPolicyBase</a> ()</td></tr>
 <tr class="memitem:ae4ca3165dd1fd696534178ef72f266df" id="r_ae4ca3165dd1fd696534178ef72f266df"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#ae4ca3165dd1fd696534178ef72f266df">~RollingPolicyBase</a> ()</td></tr>
-<tr class="memitem:a82821429ecb732515795e26878d3da2b" id="r_a82821429ecb732515795e26878d3da2b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82821429ecb732515795e26878d3da2b">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a82821429ecb732515795e26878d3da2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
+<tr class="memitem:ac46b2e76943e6a96bc6f00fca837f3d9" id="r_ac46b2e76943e6a96bc6f00fca837f3d9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac46b2e76943e6a96bc6f00fca837f3d9">activateOptions</a> () override</td></tr>
+<tr class="memdesc:ac46b2e76943e6a96bc6f00fca837f3d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
 <tr class="memitem:a72a8efd3d2b89be20421a5c66b56de1d" id="r_a72a8efd3d2b89be20421a5c66b56de1d"><td class="memItemLeft">virtual <a class="el" href="namespacelog4cxx_1_1pattern.html#a46412c36b812db386d71ed0321e7ab05">pattern::PatternMap</a>&#160;</td><td class="memItemRight"><a class="el" href="#a72a8efd3d2b89be20421a5c66b56de1d">getFormatSpecifiers</a> () const =0</td></tr>
 <tr class="memdesc:a72a8efd3d2b89be20421a5c66b56de1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">A map from a name to the object implementing the (date or index) formatting.  <br /></td></tr>
 <tr class="memitem:aa6065f41b297c5571fa046ccaf62a824" id="r_aa6065f41b297c5571fa046ccaf62a824"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa6065f41b297c5571fa046ccaf62a824">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
@@ -264,8 +264,8 @@ Protected Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a82821429ecb732515795e26878d3da2b" name="a82821429ecb732515795e26878d3da2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a82821429ecb732515795e26878d3da2b">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
+<a id="ac46b2e76943e6a96bc6f00fca837f3d9" name="ac46b2e76943e6a96bc6f00fca837f3d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac46b2e76943e6a96bc6f00fca837f3d9">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -274,7 +274,7 @@ Protected Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::rolling::RollingPolicyBase::activateOptions </td>
+          <td class="memname">bool log4cxx::rolling::RollingPolicyBase::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -290,9 +290,9 @@ Protected Member Functions</h2></td></tr>
 <p>Activate the options that were previously set with calls to option setters.    </p>
 <p>Converts the file name pattern to a collection of formaters. </p>
 
-<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler</a>.</p>
+<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler</a>.</p>
 
-<p>Reimplemented in <a class="el" href="classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#ae011b9a18346ac49bad8c66052265b0f">log4cxx::rolling::TimeBasedRollingPolicy</a>.</p>
+<p>Reimplemented in <a class="el" href="classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#ab86259f26f98e32ca6d09ea9a51761b2">log4cxx::rolling::TimeBasedRollingPolicy</a>.</p>
 
 </div>
 </div>
@@ -303,7 +303,7 @@ Protected Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler::activateOptions</a> </td>
+          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler::activateOptions</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -311,7 +311,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000041">Deprecated</a></b></dt><dd>This function is deprecated and will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a82821429ecb732515795e26878d3da2b" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#ac46b2e76943e6a96bc6f00fca837f3d9" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
 
 </div>
 </div>

@@ -159,8 +159,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4ad86b0cb39e9aeced493e6a6e654d1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A remote server at <code>address</code> and <code>port</code>, with a retry after <code>millisecondDelay</code> when unable to establish a connection.  <br /></td></tr>
 <tr class="memitem:ad6c41fc634b97002f569c22396f901da" id="r_ad6c41fc634b97002f569c22396f901da"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad6c41fc634b97002f569c22396f901da">SocketAppenderSkeleton</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;host, int port, int millisecondDelay)</td></tr>
 <tr class="memdesc:ad6c41fc634b97002f569c22396f901da"><td class="mdescLeft">&#160;</td><td class="mdescRight">A remote server at <code>host</code> and <code>port</code>, with a retry after <code>millisecondDelay</code> when unable to establish a connection.  <br /></td></tr>
-<tr class="memitem:a3709020b2edce60f92cc088fa2c263f7" id="r_a3709020b2edce60f92cc088fa2c263f7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3709020b2edce60f92cc088fa2c263f7">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a3709020b2edce60f92cc088fa2c263f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects to the configured <b>RemoteHost</b> and <b>Port</b>.  <br /></td></tr>
+<tr class="memitem:aa1a4be8a61d919eff181189452ee77e5" id="r_aa1a4be8a61d919eff181189452ee77e5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa1a4be8a61d919eff181189452ee77e5">activateOptions</a> () override</td></tr>
+<tr class="memdesc:aa1a4be8a61d919eff181189452ee77e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects to the configured <b>RemoteHost</b> and <b>Port</b>.  <br /></td></tr>
 <tr class="memitem:af0a4f31b1042b93b4993f0d5e69327df" id="r_af0a4f31b1042b93b4993f0d5e69327df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0a4f31b1042b93b4993f0d5e69327df">append</a> (const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a> &amp;event) override</td></tr>
 <tr class="memdesc:af0a4f31b1042b93b4993f0d5e69327df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends the message that the configured <a class="el" href="classlog4cxx_1_1Layout.html" title="Extend this abstract class to create your own log layout format.">Layout</a> produces from <code>event</code> to the output sink.  <br /></td></tr>
 <tr class="memitem:a6ba5750166f7bbadfde98898acdcde44" id="r_a6ba5750166f7bbadfde98898acdcde44"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6ba5750166f7bbadfde98898acdcde44">setRemoteHost</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;newValue)</td></tr>
@@ -379,8 +379,8 @@ Protected Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a3709020b2edce60f92cc088fa2c263f7" name="a3709020b2edce60f92cc088fa2c263f7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3709020b2edce60f92cc088fa2c263f7">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
+<a id="aa1a4be8a61d919eff181189452ee77e5" name="aa1a4be8a61d919eff181189452ee77e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1a4be8a61d919eff181189452ee77e5">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -389,7 +389,7 @@ Protected Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::net::SocketAppenderSkeleton::activateOptions </td>
+          <td class="memname">bool log4cxx::net::SocketAppenderSkeleton::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -404,7 +404,7 @@ Protected Member Functions</h2></td></tr>
 
 <p>Connects to the configured <b>RemoteHost</b> and <b>Port</b>. </p>
 
-<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a59bad7bedbefa125889471a26068acd0">log4cxx::AppenderSkeleton</a>.</p>
+<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a61d79c13e4e4072400345dd328ac5255">log4cxx::AppenderSkeleton</a>.</p>
 
 </div>
 </div>
@@ -415,7 +415,7 @@ Protected Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler::activateOptions</a> </td>
+          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler::activateOptions</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -423,7 +423,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000041">Deprecated</a></b></dt><dd>This function is deprecated and will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a3709020b2edce60f92cc088fa2c263f7" title="Connects to the configured RemoteHost and Port.">activateOptions()</a> without parameters instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#aa1a4be8a61d919eff181189452ee77e5" title="Connects to the configured RemoteHost and Port.">activateOptions()</a> without parameters instead</dd></dl>
 
 </div>
 </div>

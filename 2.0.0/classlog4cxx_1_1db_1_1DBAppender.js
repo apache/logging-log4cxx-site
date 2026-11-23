@@ -2,7 +2,7 @@ var classlog4cxx_1_1db_1_1DBAppender =
 [
     [ "DBAppender", "classlog4cxx_1_1db_1_1DBAppender.html#ad77942e68c0904d7f72b4a13fd8504de", null ],
     [ "~DBAppender", "classlog4cxx_1_1db_1_1DBAppender.html#a3cf17af552b2d877bbeaa03a9dd9ebef", null ],
-    [ "activateOptions", "classlog4cxx_1_1db_1_1DBAppender.html#a6d835e0571f229e4eec76ba7a67d6b12", null ],
+    [ "activateOptions", "classlog4cxx_1_1db_1_1DBAppender.html#ad244a75294518f5c373eedc69f6641a4", null ],
     [ "append", "classlog4cxx_1_1db_1_1DBAppender.html#ac2f44c1d0a7064e983e12b84d9863f21", null ],
     [ "getSql", "classlog4cxx_1_1db_1_1DBAppender.html#a4a746eed383a1c044359ec29a9db6291", null ],
     [ "setOption", "classlog4cxx_1_1db_1_1DBAppender.html#a5ef06427b346152e107c87e69b658dee", null ],

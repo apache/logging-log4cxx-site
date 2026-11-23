@@ -11,6 +11,7 @@ var annotated_dup =
       ] ],
       [ "filter", "namespacelog4cxx_1_1filter.html", [
         [ "AndFilter", "classlog4cxx_1_1filter_1_1AndFilter.html", "classlog4cxx_1_1filter_1_1AndFilter" ],
+        [ "BurstFilter", "classlog4cxx_1_1filter_1_1BurstFilter.html", "classlog4cxx_1_1filter_1_1BurstFilter" ],
         [ "DenyAllFilter", "classlog4cxx_1_1filter_1_1DenyAllFilter.html", "classlog4cxx_1_1filter_1_1DenyAllFilter" ],
         [ "ExpressionFilter", "classlog4cxx_1_1filter_1_1ExpressionFilter.html", "classlog4cxx_1_1filter_1_1ExpressionFilter" ],
         [ "LevelMatchFilter", "classlog4cxx_1_1filter_1_1LevelMatchFilter.html", "classlog4cxx_1_1filter_1_1LevelMatchFilter" ],
@@ -148,6 +149,7 @@ var annotated_dup =
         [ "NDCPatternConverter", "classlog4cxx_1_1pattern_1_1NDCPatternConverter.html", "classlog4cxx_1_1pattern_1_1NDCPatternConverter" ],
         [ "PatternConverter", "classlog4cxx_1_1pattern_1_1PatternConverter.html", "classlog4cxx_1_1pattern_1_1PatternConverter" ],
         [ "PatternParser", "classlog4cxx_1_1pattern_1_1PatternParser.html", null ],
+        [ "ProcessIdPatternConverter", "classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html", "classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter" ],
         [ "PropertiesPatternConverter", "classlog4cxx_1_1pattern_1_1PropertiesPatternConverter.html", "classlog4cxx_1_1pattern_1_1PropertiesPatternConverter" ],
         [ "RelativeTimePatternConverter", "classlog4cxx_1_1pattern_1_1RelativeTimePatternConverter.html", "classlog4cxx_1_1pattern_1_1RelativeTimePatternConverter" ],
         [ "ShortFileLocationPatternConverter", "classlog4cxx_1_1pattern_1_1ShortFileLocationPatternConverter.html", "classlog4cxx_1_1pattern_1_1ShortFileLocationPatternConverter" ],
@@ -204,6 +206,7 @@ var annotated_dup =
       [ "BasicConfigurator", "classlog4cxx_1_1BasicConfigurator.html", "classlog4cxx_1_1BasicConfigurator" ],
       [ "ConsoleAppender", "classlog4cxx_1_1ConsoleAppender.html", "classlog4cxx_1_1ConsoleAppender" ],
       [ "DefaultConfigurator", "classlog4cxx_1_1DefaultConfigurator.html", null ],
+      [ "ECSLayout", "classlog4cxx_1_1ECSLayout.html", "classlog4cxx_1_1ECSLayout" ],
       [ "File", "classlog4cxx_1_1File.html", "classlog4cxx_1_1File" ],
       [ "FileAppender", "classlog4cxx_1_1FileAppender.html", "classlog4cxx_1_1FileAppender" ],
       [ "FMTLayout", "classlog4cxx_1_1FMTLayout.html", "classlog4cxx_1_1FMTLayout" ],

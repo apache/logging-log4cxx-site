@@ -3,7 +3,7 @@ var classlog4cxx_1_1FMTLayout =
     [ "FMTLayout", "classlog4cxx_1_1FMTLayout.html#a6187b3135fc872bb1d6c261409043b55", null ],
     [ "FMTLayout", "classlog4cxx_1_1FMTLayout.html#a9187819628a5c94d8783cea30af739ad", null ],
     [ "~FMTLayout", "classlog4cxx_1_1FMTLayout.html#a4e7441a520aebb5bebdea681deefe624", null ],
-    [ "activateOptions", "classlog4cxx_1_1FMTLayout.html#a06342b222d267cc8efff2ab48bc7fe1b", null ],
+    [ "activateOptions", "classlog4cxx_1_1FMTLayout.html#aa1cc513ded0833c25be54c95761a9bea", null ],
     [ "format", "classlog4cxx_1_1FMTLayout.html#a667a4fad43ec3de538ab0ee375ea5e5e", null ],
     [ "format", "classlog4cxx_1_1FMTLayout.html#aec270a094df8494e8117c69cee426de9", null ],
     [ "getConversionPattern", "classlog4cxx_1_1FMTLayout.html#a2079685b53ab28a7b780777ed152a171", null ],

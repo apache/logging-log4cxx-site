@@ -3,7 +3,7 @@ var classlog4cxx_1_1AppenderSkeleton =
     [ "AppenderSkeleton", "classlog4cxx_1_1AppenderSkeleton.html#accb02a0eabe4b11f2c771b4c796f3739", null ],
     [ "AppenderSkeleton", "classlog4cxx_1_1AppenderSkeleton.html#a27e65584565f68d3f17f152a21fcd91d", null ],
     [ "~AppenderSkeleton", "classlog4cxx_1_1AppenderSkeleton.html#aa281300e79f814e8458511552debce57", null ],
-    [ "activateOptions", "classlog4cxx_1_1AppenderSkeleton.html#a59bad7bedbefa125889471a26068acd0", null ],
+    [ "activateOptions", "classlog4cxx_1_1AppenderSkeleton.html#a61d79c13e4e4072400345dd328ac5255", null ],
     [ "activateOptions", "classlog4cxx_1_1AppenderSkeleton.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "addFilter", "classlog4cxx_1_1AppenderSkeleton.html#a62757130f678fb9e1b236a07297212cc", null ],
     [ "append", "classlog4cxx_1_1AppenderSkeleton.html#a8d784b0800f51afd9a19de38a80510de", null ],

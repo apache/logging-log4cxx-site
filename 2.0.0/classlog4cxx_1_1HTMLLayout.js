@@ -2,7 +2,6 @@ var classlog4cxx_1_1HTMLLayout =
 [
     [ "HTMLLayout", "classlog4cxx_1_1HTMLLayout.html#a40604ca7e4deab6bdca95c098d2b46c4", null ],
     [ "~HTMLLayout", "classlog4cxx_1_1HTMLLayout.html#adff6e331a8a6c3eb5fac797bd9ed24a7", null ],
-    [ "activateOptions", "classlog4cxx_1_1HTMLLayout.html#ae2f02c77d591b724d44c9775a3d46f1c", null ],
     [ "appendFooter", "classlog4cxx_1_1HTMLLayout.html#ad0d8ef90bbdcb6fc67e1a4a06ca326bd", null ],
     [ "appendFooter", "classlog4cxx_1_1HTMLLayout.html#a5800f6a57df7b98636646de5a43b6d1f", null ],
     [ "appendHeader", "classlog4cxx_1_1HTMLLayout.html#a03ac33b7eaf1cfe4914ac950b86b5e68", null ],

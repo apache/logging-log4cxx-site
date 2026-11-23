@@ -3,7 +3,7 @@ var classlog4cxx_1_1rolling_1_1RollingPolicyBase =
     [ "RollingPolicyBase", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a98afc4556255994004930fb0de1c61f4", null ],
     [ "~RollingPolicyBase", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#ae4ca3165dd1fd696534178ef72f266df", null ],
     [ "RollingPolicyBase", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a49d9805f3d3b9c781c30c109db5f5273", null ],
-    [ "activateOptions", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a82821429ecb732515795e26878d3da2b", null ],
+    [ "activateOptions", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#ac46b2e76943e6a96bc6f00fca837f3d9", null ],
     [ "activateOptions", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "formatFileName", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a18c930c2f5aae3dac32f0e66a4016e40", null ],
     [ "getCreateIntermediateDirectories", "classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#ac48bde3bfb010cb910a1c3aaab17c4d8", null ],
