@@ -131,6 +131,7 @@ var hierarchy =
             [ "log4cxx::pattern::ClassNamePatternConverter", "classlog4cxx_1_1pattern_1_1ClassNamePatternConverter.html", null ],
             [ "log4cxx::pattern::LoggerPatternConverter", "classlog4cxx_1_1pattern_1_1LoggerPatternConverter.html", null ]
           ] ],
+          [ "log4cxx::pattern::ProcessIdPatternConverter", "classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html", null ],
           [ "log4cxx::pattern::PropertiesPatternConverter", "classlog4cxx_1_1pattern_1_1PropertiesPatternConverter.html", null ],
           [ "log4cxx::pattern::RelativeTimePatternConverter", "classlog4cxx_1_1pattern_1_1RelativeTimePatternConverter.html", null ],
           [ "log4cxx::pattern::ShortFileLocationPatternConverter", "classlog4cxx_1_1pattern_1_1ShortFileLocationPatternConverter.html", null ],
@@ -188,6 +189,7 @@ var hierarchy =
           ] ]
         ] ],
         [ "log4cxx::Layout", "classlog4cxx_1_1Layout.html", [
+          [ "log4cxx::ECSLayout", "classlog4cxx_1_1ECSLayout.html", null ],
           [ "log4cxx::FMTLayout", "classlog4cxx_1_1FMTLayout.html", null ],
           [ "log4cxx::HTMLLayout", "classlog4cxx_1_1HTMLLayout.html", null ],
           [ "log4cxx::JSONLayout", "classlog4cxx_1_1JSONLayout.html", null ],
@@ -213,6 +215,7 @@ var hierarchy =
         ] ],
         [ "log4cxx::spi::Filter", "classlog4cxx_1_1spi_1_1Filter.html", [
           [ "log4cxx::filter::AndFilter", "classlog4cxx_1_1filter_1_1AndFilter.html", null ],
+          [ "log4cxx::filter::BurstFilter", "classlog4cxx_1_1filter_1_1BurstFilter.html", null ],
           [ "log4cxx::filter::DenyAllFilter", "classlog4cxx_1_1filter_1_1DenyAllFilter.html", null ],
           [ "log4cxx::filter::ExpressionFilter", "classlog4cxx_1_1filter_1_1ExpressionFilter.html", null ],
           [ "log4cxx::filter::LevelMatchFilter", "classlog4cxx_1_1filter_1_1LevelMatchFilter.html", null ],

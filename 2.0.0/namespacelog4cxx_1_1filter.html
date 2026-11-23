@@ -134,6 +134,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacelog4c
 Classes</h2></td></tr>
 <tr class="memitem:AndFilter" id="r_AndFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1filter_1_1AndFilter.html">AndFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A filter that 'and's the results of any number of contained filters together.  <a href="classlog4cxx_1_1filter_1_1AndFilter.html#details">More...</a><br /></td></tr>
+<tr class="memitem:BurstFilter" id="r_BurstFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html">BurstFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A filter that limits the rate at which logging events are passed on, so a burst of logging requests (for example, an error repeated in a tight loop) cannot flood the output of an appender.  <a href="classlog4cxx_1_1filter_1_1BurstFilter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DenyAllFilter" id="r_DenyAllFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1filter_1_1DenyAllFilter.html">DenyAllFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This filter drops all logging events.  <a href="classlog4cxx_1_1filter_1_1DenyAllFilter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ExpressionFilter" id="r_ExpressionFilter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1filter_1_1ExpressionFilter.html">ExpressionFilter</a></td></tr>
@@ -156,6 +158,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a9bc1148cd847f8b9147b37a232eb0d73" id="r_a9bc1148cd847f8b9147b37a232eb0d73"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9bc1148cd847f8b9147b37a232eb0d73">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1filter_1_1AndFilter.html">AndFilter</a>)</td></tr>
+<tr class="memitem:abb978366b0494a7df2d1f4cf8b893ef2" id="r_abb978366b0494a7df2d1f4cf8b893ef2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abb978366b0494a7df2d1f4cf8b893ef2">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html">BurstFilter</a>)</td></tr>
 <tr class="memitem:a05e1940b32acea2490a1e889e4f27a24" id="r_a05e1940b32acea2490a1e889e4f27a24"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a05e1940b32acea2490a1e889e4f27a24">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1filter_1_1DenyAllFilter.html">DenyAllFilter</a>)</td></tr>
 <tr class="memitem:a4cf4069e6c5fb389509d09582204d2f3" id="r_a4cf4069e6c5fb389509d09582204d2f3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4cf4069e6c5fb389509d09582204d2f3">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html">LevelMatchFilter</a>)</td></tr>
 <tr class="memitem:ad09ae2833e8a5e3bbc713b2ce607fc8f" id="r_ad09ae2833e8a5e3bbc713b2ce607fc8f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad09ae2833e8a5e3bbc713b2ce607fc8f">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html">LevelRangeFilter</a>)</td></tr>
@@ -166,7 +169,7 @@ Functions</h2></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a9bc1148cd847f8b9147b37a232eb0d73" name="a9bc1148cd847f8b9147b37a232eb0d73"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9bc1148cd847f8b9147b37a232eb0d73">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bc1148cd847f8b9147b37a232eb0d73">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,8 +185,25 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="abb978366b0494a7df2d1f4cf8b893ef2" name="abb978366b0494a7df2d1f4cf8b893ef2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb978366b0494a7df2d1f4cf8b893ef2">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/9]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">log4cxx::filter::LOG4CXX_PTR_DEF </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html">BurstFilter</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a05e1940b32acea2490a1e889e4f27a24" name="a05e1940b32acea2490a1e889e4f27a24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a05e1940b32acea2490a1e889e4f27a24">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a05e1940b32acea2490a1e889e4f27a24">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -200,7 +220,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a4cf4069e6c5fb389509d09582204d2f3" name="a4cf4069e6c5fb389509d09582204d2f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4cf4069e6c5fb389509d09582204d2f3">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cf4069e6c5fb389509d09582204d2f3">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -217,7 +237,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ad09ae2833e8a5e3bbc713b2ce607fc8f" name="ad09ae2833e8a5e3bbc713b2ce607fc8f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad09ae2833e8a5e3bbc713b2ce607fc8f">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad09ae2833e8a5e3bbc713b2ce607fc8f">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -234,7 +254,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a664f29f428e27427766aeddc5852fac5" name="a664f29f428e27427766aeddc5852fac5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a664f29f428e27427766aeddc5852fac5">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a664f29f428e27427766aeddc5852fac5">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -251,7 +271,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="adddb81167ab1a7b8085a9d1ae2578e82" name="adddb81167ab1a7b8085a9d1ae2578e82"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adddb81167ab1a7b8085a9d1ae2578e82">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#adddb81167ab1a7b8085a9d1ae2578e82">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[7/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -268,7 +288,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a7407d48ec94123744ba2725fd738ae80" name="a7407d48ec94123744ba2725fd738ae80"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7407d48ec94123744ba2725fd738ae80">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[7/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7407d48ec94123744ba2725fd738ae80">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[8/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -285,7 +305,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a2c735785a6c4370e169a8318b386d512" name="a2c735785a6c4370e169a8318b386d512"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2c735785a6c4370e169a8318b386d512">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[8/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c735785a6c4370e169a8318b386d512">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[9/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

@@ -143,6 +143,7 @@ Excluding Log Output</h1>
 <p>See the documentation for <a class="el" href="classlog4cxx_1_1spi_1_1Filter.html" title="log4cxx::spi::Filter">Filter</a> for some more information, or view a <a class="el" href="configuration-files.html#configuration-samples" title="Configuration Samples">configuration sample</a>.</p>
 <p>The following filters are available:</p><ul>
 <li><a class="el" href="classlog4cxx_1_1filter_1_1AndFilter.html" title="log4cxx::filter::AndFilter">AndFilter</a> - Takes in a list of filters that must all match</li>
+<li><a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html" title="log4cxx::filter::BurstFilter">BurstFilter</a> - Limit the rate at which log messages of a given level and below are logged</li>
 <li><a class="el" href="classlog4cxx_1_1filter_1_1DenyAllFilter.html" title="log4cxx::filter::DenyAllFilter">DenyAllFilter</a> - Drops all log messages that reach it</li>
 <li><a class="el" href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html" title="log4cxx::filter::LevelMatchFilter">LevelMatchFilter</a> - Filter log messages based off of their level</li>
 <li><a class="el" href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html" title="log4cxx::filter::LevelRangeFilter">LevelRangeFilter</a> - Filter log messages based off of their level in a given range</li>
@@ -327,8 +328,52 @@ Using the Request Location</h2>
 <div class="line">        &lt;<span class="keywordtype">appender-ref</span>   <span class="keyword">ref</span>=<span class="stringliteral">&quot;SIMPLE&quot;</span>    /&gt;</div>
 <div class="line">    &lt;/<span class="keywordtype">root</span>&gt;</div>
 <div class="line">&lt;/<span class="keywordtype">log4j:configuration</span>&gt;</div>
-</div><!-- fragment --><p>Doing this allows us to still see the "About to do something!" message, but ignore each iteration of the loop. </p>
-</div></div><!-- contents -->
+</div><!-- fragment --><p>Doing this allows us to still see the "About to do something!" message, but ignore each iteration of the loop.</p>
+<h2 class="doxsection"><a class="anchor" id="burst-filter"></a>
+Limiting the Rate of Log Output</h2>
+<p>The <a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html" title="log4cxx::filter::BurstFilter">BurstFilter</a> limits the rate at which log messages are logged, so that a burst of log messages (for example, an error that is reported in a tight loop) does not flood the log output and slow down the application.</p>
+<p>Log messages with a level that is less severe than or equal to the <span class="tt">Level</span> parameter are limited to an average of <span class="tt">Rate</span> log messages per second, after allowing a burst of up to <span class="tt">MaxBurst</span> log messages. Log messages that exceed the limit are dropped. More severe log messages are never dropped by this filter.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadLeft"><b>Parameter Name</b>  </th><th class="markdownTableHeadLeft"><b>Type</b>  </th><th class="markdownTableHeadLeft"><b>Description</b>  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft">Level  </td><td class="markdownTableBodyLeft">LogString  </td><td class="markdownTableBodyLeft">The most severe level that is subject to the rate limit. The default value is <span class="tt">WARN</span>.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyLeft">Rate  </td><td class="markdownTableBodyLeft">int  </td><td class="markdownTableBodyLeft">The average number of log messages per second that are logged once a burst is used up. The default value is <span class="tt">10</span>.  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft">MaxBurst  </td><td class="markdownTableBodyLeft">int  </td><td class="markdownTableBodyLeft">The maximum number of log messages that are logged in a burst. The default value is ten times the <span class="tt">Rate</span>.  </td></tr>
+</table>
+<p>In this configuration, a burst of up to 100 log messages at level <span class="tt">WARN</span> and below is logged, after which an average of 16 of these log messages per second are logged. All <span class="tt">ERROR</span> and <span class="tt">FATAL</span> log messages are logged:</p>
+<div class="fragment"><div class="line">&lt;?<span class="keyword">xml</span> <span class="keyword">version</span>=<span class="stringliteral">&quot;1.0&quot;</span> <span class="keyword">encoding</span>=<span class="stringliteral">&quot;UTF-8&quot;</span>?&gt;</div>
+<div class="line">&lt;<span class="keywordtype">log4j:configuration</span> <span class="keyword">xmlns:log4j</span>=<span class="stringliteral">&quot;http://logging.apache.org/&quot;</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">appender</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;SIMPLE&quot;</span> <span class="keyword">class</span>=<span class="stringliteral">&quot;ConsoleAppender&quot;</span>&gt;</div>
+<div class="line">        &lt;<span class="keywordtype">layout</span> <span class="keyword">class</span>=<span class="stringliteral">&quot;org.apache.log4j.PatternLayout&quot;</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">param</span> <span class="keyword">name</span>=<span class="stringliteral">&quot;ConversionPattern&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;%p - %m%n&quot;</span>/&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">layout</span>&gt;</div>
+<div class="line"> </div>
+<div class="line">        &lt;<span class="keywordtype">filter</span> <span class="keyword">class</span>=<span class="stringliteral">&quot;BurstFilter&quot;</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">param</span>  <span class="keyword">name</span>=<span class="stringliteral">&quot;Level&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;WARN&quot;</span> /&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">param</span>  <span class="keyword">name</span>=<span class="stringliteral">&quot;Rate&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;16&quot;</span> /&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">param</span>  <span class="keyword">name</span>=<span class="stringliteral">&quot;MaxBurst&quot;</span> <span class="keyword">value</span>=<span class="stringliteral">&quot;100&quot;</span> /&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">filter</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">appender</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">root</span>&gt;</div>
+<div class="line">        &lt;<span class="keywordtype">priority</span>       <span class="keyword">value</span>=<span class="stringliteral">&quot;all&quot;</span>     /&gt;</div>
+<div class="line">        &lt;<span class="keywordtype">appender-ref</span>   <span class="keyword">ref</span>=<span class="stringliteral">&quot;SIMPLE&quot;</span>    /&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">root</span>&gt;</div>
+<div class="line">&lt;/<span class="keywordtype">log4j:configuration</span>&gt;</div>
+</div><!-- fragment --><p>The equivalent <a class="el" href="classlog4cxx_1_1PropertyConfigurator.html" title="log4cxx::PropertyConfigurator">properties file</a> configuration is:</p>
+<div class="fragment"><div class="line">log4j.rootLogger=ALL, SIMPLE</div>
+<div class="line"> </div>
+<div class="line">log4j.appender.SIMPLE=org.apache.log4j.ConsoleAppender</div>
+<div class="line">log4j.appender.SIMPLE.layout=org.apache.log4j.PatternLayout</div>
+<div class="line">log4j.appender.SIMPLE.layout.ConversionPattern=%p - %m%n</div>
+<div class="line"> </div>
+<div class="line">log4j.appender.SIMPLE.filter.1=org.apache.log4j.filter.BurstFilter</div>
+<div class="line">log4j.appender.SIMPLE.filter.1.Level=WARN</div>
+<div class="line">log4j.appender.SIMPLE.filter.1.Rate=16</div>
+<div class="line">log4j.appender.SIMPLE.filter.1.MaxBurst=100</div>
+</div><!-- fragment --> </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

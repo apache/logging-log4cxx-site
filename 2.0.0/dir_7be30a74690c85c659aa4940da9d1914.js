@@ -17,6 +17,7 @@ var dir_7be30a74690c85c659aa4940da9d1914 =
     [ "basicconfigurator.h", "basicconfigurator_8h.html", "basicconfigurator_8h" ],
     [ "consoleappender.h", "consoleappender_8h.html", "consoleappender_8h" ],
     [ "defaultconfigurator.h", "defaultconfigurator_8h.html", "defaultconfigurator_8h" ],
+    [ "ecslayout.h", "ecslayout_8h.html", "ecslayout_8h" ],
     [ "file.h", "file_8h.html", "file_8h" ],
     [ "fileappender.h", "fileappender_8h.html", "fileappender_8h" ],
     [ "fmtlayout.h", "fmtlayout_8h.html", "fmtlayout_8h" ],

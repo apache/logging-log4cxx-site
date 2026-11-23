@@ -2,7 +2,7 @@ var classlog4cxx_1_1JSONLayout =
 [
     [ "JSONLayout", "classlog4cxx_1_1JSONLayout.html#a8d260eb3e05d2b25498ec37deee12454", null ],
     [ "~JSONLayout", "classlog4cxx_1_1JSONLayout.html#a14bf7660f54b3cef896a10d326e079e8", null ],
-    [ "activateOptions", "classlog4cxx_1_1JSONLayout.html#ac98a72b5ca7a9a5fe0a9c7008ad39291", null ],
+    [ "activateOptions", "classlog4cxx_1_1JSONLayout.html#a3647908e0fabc100491e1b331d194435", null ],
     [ "appendQuotedEscapedString", "classlog4cxx_1_1JSONLayout.html#a142d4016c9f8c4916605561aae34d855", null ],
     [ "appendSerializedLocationInfo", "classlog4cxx_1_1JSONLayout.html#ad29cc3a9a5dd1566e152e2fa00697eed", null ],
     [ "appendSerializedMDC", "classlog4cxx_1_1JSONLayout.html#a3be3210487ed9e058e06b94926729e32", null ],

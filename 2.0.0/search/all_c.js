@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['base_5fclass_0',['BASE_CLASS',['../classlog4cxx_1_1filter_1_1DenyAllFilter.html#aeca122b108a39024e0686a8c77d7401e',1,'log4cxx::filter::DenyAllFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LevelMatchFilter.html#a0d0dbdebde3bb3ae71d9a06842151d4a',1,'log4cxx::filter::LevelMatchFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LevelRangeFilter.html#ac5377b32092a7a4cac9d069d41a09791',1,'log4cxx::filter::LevelRangeFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LoggerMatchFilter.html#adc12e9c645cfaa3bcf139425aeda73c9',1,'log4cxx::filter::LoggerMatchFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1StringMatchFilter.html#ace88350fee03fa47ad58771369a4197a',1,'log4cxx::filter::StringMatchFilter::BASE_CLASS']]],
+  ['base_5fclass_0',['BASE_CLASS',['../classlog4cxx_1_1filter_1_1BurstFilter.html#a798aaef5b1cc1dbf31f57a359b5ca14f',1,'log4cxx::filter::BurstFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1DenyAllFilter.html#aeca122b108a39024e0686a8c77d7401e',1,'log4cxx::filter::DenyAllFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LevelMatchFilter.html#a0d0dbdebde3bb3ae71d9a06842151d4a',1,'log4cxx::filter::LevelMatchFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LevelRangeFilter.html#ac5377b32092a7a4cac9d069d41a09791',1,'log4cxx::filter::LevelRangeFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1LoggerMatchFilter.html#adc12e9c645cfaa3bcf139425aeda73c9',1,'log4cxx::filter::LoggerMatchFilter::BASE_CLASS'],['../classlog4cxx_1_1filter_1_1StringMatchFilter.html#ace88350fee03fa47ad58771369a4197a',1,'log4cxx::filter::StringMatchFilter::BASE_CLASS']]],
   ['basic_20selection_20rule_1',['Basic Selection Rule',['../concepts.html#selection-rule',1,'']]],
   ['basicconfigurator_2',['BasicConfigurator',['../classlog4cxx_1_1BasicConfigurator.html',1,'log4cxx::BasicConfigurator'],['../classlog4cxx_1_1BasicConfigurator.html#aa51873bc76876a303c6a960fbf7ef179',1,'log4cxx::BasicConfigurator::BasicConfigurator()']]],
   ['basicconfigurator_2eh_3',['basicconfigurator.h',['../basicconfigurator_8h.html',1,'']]],
@@ -22,13 +22,15 @@ var searchData=
   ['building_20with_20cmake_19',['Building with CMake',['../build-cmake.html',1,'build']]],
   ['building_20with_20vcpkg_20',['Building with vcpkg',['../build-vcpkg.html',1,'build']]],
   ['buildsystems_2emd_21',['buildsystems.md',['../buildsystems_8md.html',1,'']]],
-  ['by_20default_22',['Why doesn&apos;t Log4cxx use buffered asynchronous output by default?',['../faq.html#buffered_output',1,'']]],
-  ['by_20log4cxx_23',['Environment Variables Used by Log4cxx',['../environment-variables.html',1,'usage-overview']]],
-  ['by_20oss_20fuzz_24',['by OSS Fuzz',['../fuzzing.html#reproduce',1,'Reproducing fuzzing failures detected by OSS-Fuzz'],['../fuzzing.html#view',1,'Viewing fuzzing failures detected by OSS-Fuzz']]],
-  ['bytearrayinputstream_25',['ByteArrayInputStream',['../classlog4cxx_1_1helpers_1_1ByteArrayInputStream.html',1,'log4cxx::helpers::ByteArrayInputStream'],['../classlog4cxx_1_1helpers_1_1ByteArrayInputStream.html#aec073e4e37aec58c87c020f0d9c92996',1,'log4cxx::helpers::ByteArrayInputStream::ByteArrayInputStream()']]],
-  ['bytearrayinputstream_2eh_26',['bytearrayinputstream.h',['../bytearrayinputstream_8h.html',1,'']]],
-  ['bytearrayoutputstream_27',['ByteArrayOutputStream',['../classlog4cxx_1_1helpers_1_1ByteArrayOutputStream.html',1,'log4cxx::helpers::ByteArrayOutputStream'],['../classlog4cxx_1_1helpers_1_1ByteArrayOutputStream.html#a2b6d9c725578d00024381f011045df9c',1,'log4cxx::helpers::ByteArrayOutputStream::ByteArrayOutputStream()']]],
-  ['bytearrayoutputstream_2eh_28',['bytearrayoutputstream.h',['../bytearrayoutputstream_8h.html',1,'']]],
-  ['bytebuffer_29',['ByteBuffer',['../classlog4cxx_1_1helpers_1_1ByteBuffer.html',1,'log4cxx::helpers::ByteBuffer'],['../classlog4cxx_1_1helpers_1_1ByteBuffer.html#ac55e6cb23371ab259e8e763a61a8abad',1,'log4cxx::helpers::ByteBuffer::ByteBuffer()']]],
-  ['bytebuffer_2eh_30',['bytebuffer.h',['../bytebuffer_8h.html',1,'']]]
+  ['burstfilter_22',['BurstFilter',['../classlog4cxx_1_1filter_1_1BurstFilter.html',1,'log4cxx::filter::BurstFilter'],['../classlog4cxx_1_1filter_1_1BurstFilter.html#afa27b48c5b2d897b85e6da4ed5554bf1',1,'log4cxx::filter::BurstFilter::BurstFilter()']]],
+  ['burstfilter_2eh_23',['burstfilter.h',['../burstfilter_8h.html',1,'']]],
+  ['by_20default_24',['Why doesn&apos;t Log4cxx use buffered asynchronous output by default?',['../faq.html#buffered_output',1,'']]],
+  ['by_20log4cxx_25',['Environment Variables Used by Log4cxx',['../environment-variables.html',1,'usage-overview']]],
+  ['by_20oss_20fuzz_26',['by OSS Fuzz',['../fuzzing.html#reproduce',1,'Reproducing fuzzing failures detected by OSS-Fuzz'],['../fuzzing.html#view',1,'Viewing fuzzing failures detected by OSS-Fuzz']]],
+  ['bytearrayinputstream_27',['ByteArrayInputStream',['../classlog4cxx_1_1helpers_1_1ByteArrayInputStream.html',1,'log4cxx::helpers::ByteArrayInputStream'],['../classlog4cxx_1_1helpers_1_1ByteArrayInputStream.html#aec073e4e37aec58c87c020f0d9c92996',1,'log4cxx::helpers::ByteArrayInputStream::ByteArrayInputStream()']]],
+  ['bytearrayinputstream_2eh_28',['bytearrayinputstream.h',['../bytearrayinputstream_8h.html',1,'']]],
+  ['bytearrayoutputstream_29',['ByteArrayOutputStream',['../classlog4cxx_1_1helpers_1_1ByteArrayOutputStream.html',1,'log4cxx::helpers::ByteArrayOutputStream'],['../classlog4cxx_1_1helpers_1_1ByteArrayOutputStream.html#a2b6d9c725578d00024381f011045df9c',1,'log4cxx::helpers::ByteArrayOutputStream::ByteArrayOutputStream()']]],
+  ['bytearrayoutputstream_2eh_30',['bytearrayoutputstream.h',['../bytearrayoutputstream_8h.html',1,'']]],
+  ['bytebuffer_31',['ByteBuffer',['../classlog4cxx_1_1helpers_1_1ByteBuffer.html',1,'log4cxx::helpers::ByteBuffer'],['../classlog4cxx_1_1helpers_1_1ByteBuffer.html#ac55e6cb23371ab259e8e763a61a8abad',1,'log4cxx::helpers::ByteBuffer::ByteBuffer()']]],
+  ['bytebuffer_2eh_32',['bytebuffer.h',['../bytebuffer_8h.html',1,'']]]
 ];

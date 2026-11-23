@@ -153,8 +153,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2972b4bb745a16f52e8b25a7ff191f90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines if a rollover may be appropriate at this time.  <br /></td></tr>
 <tr class="memitem:ad11229f5379f5097b62838a61ca84f1b" id="r_ad11229f5379f5097b62838a61ca84f1b"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#ad11229f5379f5097b62838a61ca84f1b">getMaxFileSize</a> ()</td></tr>
 <tr class="memitem:a2cd1f0fe1c82f52b3ac7f36f5cbf7914" id="r_a2cd1f0fe1c82f52b3ac7f36f5cbf7914"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2cd1f0fe1c82f52b3ac7f36f5cbf7914">setMaxFileSize</a> (size_t l)</td></tr>
-<tr class="memitem:a5426bd77fb2ac6d95ab2be0bed941af9" id="r_a5426bd77fb2ac6d95ab2be0bed941af9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5426bd77fb2ac6d95ab2be0bed941af9">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a5426bd77fb2ac6d95ab2be0bed941af9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
+<tr class="memitem:aaa866118563b2951904f26865ebbedac" id="r_aaa866118563b2951904f26865ebbedac"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaa866118563b2951904f26865ebbedac">activateOptions</a> () override</td></tr>
+<tr class="memdesc:aaa866118563b2951904f26865ebbedac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
 <tr class="memitem:a3c707ffd5752dec557aff230c9d1d9e4" id="r_a3c707ffd5752dec557aff230c9d1d9e4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c707ffd5752dec557aff230c9d1d9e4">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:a3c707ffd5752dec557aff230c9d1d9e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.     <br /></td></tr>
 <tr class="inherit_header pub_methods_classlog4cxx_1_1rolling_1_1TriggeringPolicy"><td colspan="2">Public Member Functions inherited from <a class="el" href="classlog4cxx_1_1rolling_1_1TriggeringPolicy.html">log4cxx::rolling::TriggeringPolicy</a></td></tr>
@@ -193,8 +193,8 @@ Protected Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a5426bd77fb2ac6d95ab2be0bed941af9" name="a5426bd77fb2ac6d95ab2be0bed941af9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5426bd77fb2ac6d95ab2be0bed941af9">&#9670;&#160;</a></span>activateOptions()</h2>
+<a id="aaa866118563b2951904f26865ebbedac" name="aaa866118563b2951904f26865ebbedac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa866118563b2951904f26865ebbedac">&#9670;&#160;</a></span>activateOptions()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -203,7 +203,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::rolling::SizeBasedTriggeringPolicy::activateOptions </td>
+          <td class="memname">bool log4cxx::rolling::SizeBasedTriggeringPolicy::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -219,7 +219,7 @@ Protected Attributes</h2></td></tr>
 <p>Activate the options that were previously set with calls to option setters.    </p>
 <p>No action is performed in this implementation. </p>
 
-<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler</a>.</p>
+<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler</a>.</p>
 
 </div>
 </div>

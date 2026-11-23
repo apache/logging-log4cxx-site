@@ -157,8 +157,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae7b9d3bd277f4bc03000ad6f533339ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>conversionPattern</code> as to control formatting.  <br /></td></tr>
 <tr class="memitem:ac9d462fd91a2a480c1fce00e897e3c37" id="r_ac9d462fd91a2a480c1fce00e897e3c37"><td class="memItemLeft"><a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac9d462fd91a2a480c1fce00e897e3c37">getConversionPattern</a> () const</td></tr>
 <tr class="memdesc:ac9d462fd91a2a480c1fce00e897e3c37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the value of the <b>ConversionPattern</b> option.  <br /></td></tr>
-<tr class="memitem:a549498a58589ab5590a0b52a7a002a04" id="r_a549498a58589ab5590a0b52a7a002a04"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a549498a58589ab5590a0b52a7a002a04">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a549498a58589ab5590a0b52a7a002a04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
+<tr class="memitem:a8beb5eb5fbda2294dcd25562d580a711" id="r_a8beb5eb5fbda2294dcd25562d580a711"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8beb5eb5fbda2294dcd25562d580a711">activateOptions</a> () override</td></tr>
+<tr class="memdesc:a8beb5eb5fbda2294dcd25562d580a711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
 <tr class="memitem:a68433bfbfdec4ff87f1d3e98d22a98f5" id="r_a68433bfbfdec4ff87f1d3e98d22a98f5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a68433bfbfdec4ff87f1d3e98d22a98f5">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:a68433bfbfdec4ff87f1d3e98d22a98f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.     <br /></td></tr>
 <tr class="memitem:a77e94bdad33a7260989db9316ba1b482" id="r_a77e94bdad33a7260989db9316ba1b482"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a77e94bdad33a7260989db9316ba1b482">ignoresThrowable</a> () const override</td></tr>
@@ -257,6 +257,11 @@ Protected Member Functions</h2></td></tr>
 </td></tr>
 <tr>
 <td align="center"><b>p</b></td><td>Used to output the level of the logging event.</td></tr>
+<tr>
+<td align="center"><p class="starttd"><b>pid</b></p>
+<p class="intertd"><b>processId</b></p>
+<p class="endtd"></p>
+</td><td>Used to output the identifier of the operating system process in which the logging event is formatted. This is useful to distinguish the output of each process when multiple processes write to the same log file. </td></tr>
 <tr>
 <td align="center"><b>r</b></td><td>Used to output the number of milliseconds elapsed since the start of the application until the creation of the logging event. </td></tr>
 <tr>
@@ -444,8 +449,8 @@ Strikethrough </li>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a549498a58589ab5590a0b52a7a002a04" name="a549498a58589ab5590a0b52a7a002a04"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a549498a58589ab5590a0b52a7a002a04">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
+<a id="a8beb5eb5fbda2294dcd25562d580a711" name="a8beb5eb5fbda2294dcd25562d580a711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8beb5eb5fbda2294dcd25562d580a711">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -454,7 +459,7 @@ Strikethrough </li>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::PatternLayout::activateOptions </td>
+          <td class="memname">bool log4cxx::PatternLayout::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -470,7 +475,7 @@ Strikethrough </li>
 <p>Activate the options that were previously set with calls to option setters.    </p>
 <p>Calls createPatternParser </p>
 
-<p>Reimplemented from <a class="el" href="classlog4cxx_1_1Layout.html#ae2f02c77d591b724d44c9775a3d46f1c">log4cxx::Layout</a>.</p>
+<p>Reimplemented from <a class="el" href="classlog4cxx_1_1Layout.html#a0cf3474dce298cebb4dbe3af60a2998e">log4cxx::Layout</a>.</p>
 
 </div>
 </div>
@@ -481,7 +486,7 @@ Strikethrough </li>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler::activateOptions</a> </td>
+          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler::activateOptions</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -489,7 +494,7 @@ Strikethrough </li>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000041">Deprecated</a></b></dt><dd>This function is deprecated and will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a549498a58589ab5590a0b52a7a002a04" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a8beb5eb5fbda2294dcd25562d580a711" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
 
 </div>
 </div>

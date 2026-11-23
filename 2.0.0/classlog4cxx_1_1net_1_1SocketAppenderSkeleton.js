@@ -5,7 +5,7 @@ var classlog4cxx_1_1net_1_1SocketAppenderSkeleton =
     [ "SocketAppenderSkeleton", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#a4ad86b0cb39e9aeced493e6a6e654d1c", null ],
     [ "SocketAppenderSkeleton", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#ad6c41fc634b97002f569c22396f901da", null ],
     [ "SocketAppenderSkeleton", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#a5fb6a3e98044a6911e8d66d512a7d673", null ],
-    [ "activateOptions", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#a3709020b2edce60f92cc088fa2c263f7", null ],
+    [ "activateOptions", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#aa1a4be8a61d919eff181189452ee77e5", null ],
     [ "activateOptions", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "append", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#af0a4f31b1042b93b4993f0d5e69327df", null ],
     [ "getDefaultDelay", "classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#af5b33f3f5982ee581f7cf3b7b5827d57", null ],

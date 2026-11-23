@@ -153,8 +153,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3cf17af552b2d877bbeaa03a9dd9ebef" id="r_a3cf17af552b2d877bbeaa03a9dd9ebef"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a3cf17af552b2d877bbeaa03a9dd9ebef">~DBAppender</a> ()</td></tr>
 <tr class="memitem:a5ef06427b346152e107c87e69b658dee" id="r_a5ef06427b346152e107c87e69b658dee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ef06427b346152e107c87e69b658dee">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:a5ef06427b346152e107c87e69b658dee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.        <br /></td></tr>
-<tr class="memitem:a6d835e0571f229e4eec76ba7a67d6b12" id="r_a6d835e0571f229e4eec76ba7a67d6b12"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6d835e0571f229e4eec76ba7a67d6b12">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a6d835e0571f229e4eec76ba7a67d6b12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the specified options.  <br /></td></tr>
+<tr class="memitem:ad244a75294518f5c373eedc69f6641a4" id="r_ad244a75294518f5c373eedc69f6641a4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad244a75294518f5c373eedc69f6641a4">activateOptions</a> () override</td></tr>
+<tr class="memdesc:ad244a75294518f5c373eedc69f6641a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the specified options.  <br /></td></tr>
 <tr class="memitem:ac2f44c1d0a7064e983e12b84d9863f21" id="r_ac2f44c1d0a7064e983e12b84d9863f21"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac2f44c1d0a7064e983e12b84d9863f21">append</a> (const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a> &amp;event) override</td></tr>
 <tr class="memdesc:ac2f44c1d0a7064e983e12b84d9863f21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the event to the buffer.  <br /></td></tr>
 <tr class="memitem:a563db5a008fe5c8877fa8cb0d27d47cc" id="r_a563db5a008fe5c8877fa8cb0d27d47cc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a563db5a008fe5c8877fa8cb0d27d47cc">setSql</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;s)</td></tr>
@@ -338,8 +338,8 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a6d835e0571f229e4eec76ba7a67d6b12" name="a6d835e0571f229e4eec76ba7a67d6b12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6d835e0571f229e4eec76ba7a67d6b12">&#9670;&#160;</a></span>activateOptions()</h2>
+<a id="ad244a75294518f5c373eedc69f6641a4" name="ad244a75294518f5c373eedc69f6641a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad244a75294518f5c373eedc69f6641a4">&#9670;&#160;</a></span>activateOptions()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,7 +348,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::db::DBAppender::activateOptions </td>
+          <td class="memname">bool log4cxx::db::DBAppender::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -363,7 +363,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Activate the specified options. </p>
 
-<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a59bad7bedbefa125889471a26068acd0">log4cxx::AppenderSkeleton</a>.</p>
+<p>Reimplemented from <a class="el" href="classlog4cxx_1_1AppenderSkeleton.html#a61d79c13e4e4072400345dd328ac5255">log4cxx::AppenderSkeleton</a>.</p>
 
 </div>
 </div>

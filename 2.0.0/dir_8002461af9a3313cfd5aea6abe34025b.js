@@ -1,6 +1,7 @@
 var dir_8002461af9a3313cfd5aea6abe34025b =
 [
     [ "andfilter.h", "andfilter_8h.html", "andfilter_8h" ],
+    [ "burstfilter.h", "burstfilter_8h.html", "burstfilter_8h" ],
     [ "denyallfilter.h", "denyallfilter_8h.html", "denyallfilter_8h" ],
     [ "expressionfilter.h", "expressionfilter_8h.html", "expressionfilter_8h" ],
     [ "levelmatchfilter.h", "levelmatchfilter_8h.html", "levelmatchfilter_8h" ],

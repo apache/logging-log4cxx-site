@@ -160,6 +160,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classlog4cxx_1_1ConsoleAppender.html" title="ConsoleAppender appends log events to stdout or stderr using a layout specified by the user.">ConsoleAppender</a> appends log events to <code>stdout</code> or <code>stderr</code> using a layout specified by the user.  <a href="classlog4cxx_1_1ConsoleAppender.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DefaultConfigurator" id="r_DefaultConfigurator"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1DefaultConfigurator.html">DefaultConfigurator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configures the repository from environmental settings and files.  <a href="classlog4cxx_1_1DefaultConfigurator.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ECSLayout" id="r_ECSLayout"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1ECSLayout.html">ECSLayout</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This layout outputs each event as a single line JSON object using the field names of the <a href="https://www.elastic.co/docs/reference/ecs">Elastic Common Schema (ECS)</a>, as described in the <a href="https://github.com/elastic/ecs-logging/tree/main/spec">ECS logging specification</a>.  <a href="classlog4cxx_1_1ECSLayout.html#details">More...</a><br /></td></tr>
 <tr class="memitem:File" id="r_File"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1File.html">File</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Holds the path to a file or directory.  <a href="classlog4cxx_1_1File.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FileAppender" id="r_FileAppender"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1FileAppender.html">FileAppender</a></td></tr>
@@ -230,6 +232,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a08e1af5ede117431a42107b3eb5fd32c" id="r_a08e1af5ede117431a42107b3eb5fd32c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a08e1af5ede117431a42107b3eb5fd32c">LOG4CXX_LIST_DEF</a> (LoggingEventList, <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a>)</td></tr>
 <tr class="memitem:a4dd14bbff1ee5f5aa9af0472d9125112" id="r_a4dd14bbff1ee5f5aa9af0472d9125112"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4dd14bbff1ee5f5aa9af0472d9125112">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1AsyncAppender.html">AsyncAppender</a>)</td></tr>
 <tr class="memitem:ad12a1c2ca749cb6c6a05b9f09fc8ec43" id="r_ad12a1c2ca749cb6c6a05b9f09fc8ec43"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad12a1c2ca749cb6c6a05b9f09fc8ec43">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1ConsoleAppender.html">ConsoleAppender</a>)</td></tr>
+<tr class="memitem:a779542e8f24e2a3dde84294c8094ac24" id="r_a779542e8f24e2a3dde84294c8094ac24"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a779542e8f24e2a3dde84294c8094ac24">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1ECSLayout.html">ECSLayout</a>)</td></tr>
 <tr class="memitem:aa8fd541156d3d0d766d0bfe724dd3e54" id="r_aa8fd541156d3d0d766d0bfe724dd3e54"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa8fd541156d3d0d766d0bfe724dd3e54">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1FileAppender.html">FileAppender</a>)</td></tr>
 <tr class="memitem:afa6afc0e4a82c3493fc101961eb65f2e" id="r_afa6afc0e4a82c3493fc101961eb65f2e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afa6afc0e4a82c3493fc101961eb65f2e">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1FMTLayout.html">FMTLayout</a>)</td></tr>
 <tr class="memitem:abe6393af314024e7ab6e6fad84343572" id="r_abe6393af314024e7ab6e6fad84343572"><td class="memTemplParams" colspan="2">template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers::Object&gt;::value, bool = std::is_base_of&lt;Type, helpers::Object&gt;::value&gt; </td></tr>
@@ -550,7 +553,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="ac860424200b65dc9449d08dc539068b2" name="ac860424200b65dc9449d08dc539068b2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac860424200b65dc9449d08dc539068b2">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac860424200b65dc9449d08dc539068b2">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -567,7 +570,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a0c569f451143c41eb98c98d8c83fbe9a" name="a0c569f451143c41eb98c98d8c83fbe9a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c569f451143c41eb98c98d8c83fbe9a">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c569f451143c41eb98c98d8c83fbe9a">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -584,7 +587,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a4dd14bbff1ee5f5aa9af0472d9125112" name="a4dd14bbff1ee5f5aa9af0472d9125112"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4dd14bbff1ee5f5aa9af0472d9125112">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dd14bbff1ee5f5aa9af0472d9125112">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -601,7 +604,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="ad12a1c2ca749cb6c6a05b9f09fc8ec43" name="ad12a1c2ca749cb6c6a05b9f09fc8ec43"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad12a1c2ca749cb6c6a05b9f09fc8ec43">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad12a1c2ca749cb6c6a05b9f09fc8ec43">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -617,8 +620,25 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 
 </div>
 </div>
+<a id="a779542e8f24e2a3dde84294c8094ac24" name="a779542e8f24e2a3dde84294c8094ac24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a779542e8f24e2a3dde84294c8094ac24">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/15]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">log4cxx::LOG4CXX_PTR_DEF </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classlog4cxx_1_1ECSLayout.html">ECSLayout</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa8fd541156d3d0d766d0bfe724dd3e54" name="aa8fd541156d3d0d766d0bfe724dd3e54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa8fd541156d3d0d766d0bfe724dd3e54">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8fd541156d3d0d766d0bfe724dd3e54">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -635,7 +655,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="afa6afc0e4a82c3493fc101961eb65f2e" name="afa6afc0e4a82c3493fc101961eb65f2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa6afc0e4a82c3493fc101961eb65f2e">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afa6afc0e4a82c3493fc101961eb65f2e">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[7/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -652,7 +672,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a002efdaeb408d1db871b8ff7a5c1dcfa" name="a002efdaeb408d1db871b8ff7a5c1dcfa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a002efdaeb408d1db871b8ff7a5c1dcfa">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[7/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a002efdaeb408d1db871b8ff7a5c1dcfa">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[8/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -669,7 +689,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="ac7a1618f0d84c53886bfaa1d88dd946b" name="ac7a1618f0d84c53886bfaa1d88dd946b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac7a1618f0d84c53886bfaa1d88dd946b">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[8/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7a1618f0d84c53886bfaa1d88dd946b">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[9/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -686,7 +706,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a8ddef2f817a835cbf4596e525fe7a76b" name="a8ddef2f817a835cbf4596e525fe7a76b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ddef2f817a835cbf4596e525fe7a76b">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[9/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ddef2f817a835cbf4596e525fe7a76b">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[10/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -703,7 +723,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a5db518d86dc7275a6089ae3eba49da6c" name="a5db518d86dc7275a6089ae3eba49da6c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5db518d86dc7275a6089ae3eba49da6c">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[10/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5db518d86dc7275a6089ae3eba49da6c">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[11/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -720,7 +740,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="aefd002553075ef58ba2c92c5dc152fb1" name="aefd002553075ef58ba2c92c5dc152fb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aefd002553075ef58ba2c92c5dc152fb1">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[11/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aefd002553075ef58ba2c92c5dc152fb1">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[12/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -737,7 +757,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a915a2895559f016b2728e0c1fb02e6fd" name="a915a2895559f016b2728e0c1fb02e6fd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a915a2895559f016b2728e0c1fb02e6fd">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[12/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a915a2895559f016b2728e0c1fb02e6fd">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[13/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -754,7 +774,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="ae0acf5b0078d3db3801be95e50ee088c" name="ae0acf5b0078d3db3801be95e50ee088c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0acf5b0078d3db3801be95e50ee088c">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[13/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0acf5b0078d3db3801be95e50ee088c">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[14/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -771,7 +791,7 @@ template&lt;typename Ret, typename Type, bool = std::is_base_of&lt;Ret, helpers:
 </div>
 </div>
 <a id="a30f3aa72b838cb70faa606b2d53b87ca" name="a30f3aa72b838cb70faa606b2d53b87ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a30f3aa72b838cb70faa606b2d53b87ca">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[14/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a30f3aa72b838cb70faa606b2d53b87ca">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[15/15]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

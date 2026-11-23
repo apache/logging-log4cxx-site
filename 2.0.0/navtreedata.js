@@ -87,23 +87,23 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "MyApp-qt_2CMakeLists_8txt-example.html",
-"classlog4cxx_1_1FMTLayout.html#a06342b222d267cc8efff2ab48bc7fe1b",
-"classlog4cxx_1_1Level.html",
-"classlog4cxx_1_1LoggerInstancePtr.html#a92877637d81d10fa7641d116bc7db545",
-"classlog4cxx_1_1filter_1_1LevelMatchFilter.html#a0cd04f3e71ca6aab9e05e7795a06fd4b",
-"classlog4cxx_1_1helpers_1_1ByteArrayOutputStream.html#abbd4669d145593c6fb8499d120cecfad",
-"classlog4cxx_1_1helpers_1_1DateFormat.html#ad0e744dc7295b9ceb5a17f28be48a2ce",
-"classlog4cxx_1_1helpers_1_1MessageBuffer.html#a773e9b6442134f6e9edc08753f1aa359",
-"classlog4cxx_1_1helpers_1_1SingletonHolder.html#aaea3bd09ce4aa8ff89ea438aee528d2b",
-"classlog4cxx_1_1helpers_1_1WideMessageBuffer.html#a9bf72125f64738358fc982d465b9a66b",
-"classlog4cxx_1_1net_1_1SocketAppenderSkeleton.html#ad5afb6dc02d624014dc4bc6b1b5b8710",
-"classlog4cxx_1_1pattern_1_1IntegerPatternConverter.html",
-"classlog4cxx_1_1rolling_1_1FileRenameAction.html",
-"classlog4cxx_1_1spi_1_1AppenderAttachable.html",
-"classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#a1217e029574f5d9da8ae6165a979733b",
-"filters.html#excluding-log-output",
-"namespacelog4cxx.html#abab74d1809c0c810f3f7eae2c3fa511e",
-"shortfilelocationpatternconverter_8h_source.html"
+"classlog4cxx_1_1ECSLayout.html#a04583237cc8a1215e775dbd26db40a58",
+"classlog4cxx_1_1JSONLayout.html#a6a81ab4747dd1aea4fedb67f57b72d19",
+"classlog4cxx_1_1Logger.html#ae06a6721a27485c4295959de4c1e3226",
+"classlog4cxx_1_1filter_1_1AndFilter.html#a1bfed48a09bbb287c9e9fdab79ebe31d",
+"classlog4cxx_1_1helpers_1_1AsyncBuffer.html#a327a6b9b67b4bd28f9fa8b8cb8b803f0",
+"classlog4cxx_1_1helpers_1_1DatagramPacket.html#a925eaae1998dd3fb754e36b2e4434e3f",
+"classlog4cxx_1_1helpers_1_1LazyPtr.html#ab9b6fee28ba93cf67e78c0c81e8cff02",
+"classlog4cxx_1_1helpers_1_1Reader.html#a4c4586c40e4b6645820f468de9000361",
+"classlog4cxx_1_1helpers_1_1TimeZone.html#a88ca9d590d148a23f5d8d019e08e82db",
+"classlog4cxx_1_1net_1_1SMTPAppender.html#a6505577a9d3999364c463592052b73a7",
+"classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html#a8e05b924dc3a02c72849167af6ad94e6",
+"classlog4cxx_1_1pattern_1_1RelativeTimePatternConverter.html#a976c1b144d37105d50aabbdce6e5b565",
+"classlog4cxx_1_1rolling_1_1RolloverDescription.html",
+"classlog4cxx_1_1spi_1_1LoggingEvent.html#a1978c14a688169bacb72696e3b69d53d",
+"dependencies.html#autotoc_md8",
+"log4cxx_2helpers_2transcoder_8h.html#aaac580d817eed963aabdcf58325bbdb4",
+"object_8h.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

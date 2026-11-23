@@ -1,7 +1,7 @@
 var classlog4cxx_1_1Layout =
 [
     [ "~Layout", "classlog4cxx_1_1Layout.html#ac4649c3faf730f066c8a88bb059077bc", null ],
-    [ "activateOptions", "classlog4cxx_1_1Layout.html#ae2f02c77d591b724d44c9775a3d46f1c", null ],
+    [ "activateOptions", "classlog4cxx_1_1Layout.html#a0cf3474dce298cebb4dbe3af60a2998e", null ],
     [ "activateOptions", "classlog4cxx_1_1Layout.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "appendFooter", "classlog4cxx_1_1Layout.html#ad8b0c834ac28a9ad9c39a6b48a4ae65b", null ],
     [ "appendFooter", "classlog4cxx_1_1Layout.html#a5800f6a57df7b98636646de5a43b6d1f", null ],

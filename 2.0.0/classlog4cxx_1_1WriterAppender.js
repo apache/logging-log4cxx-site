@@ -4,8 +4,6 @@ var classlog4cxx_1_1WriterAppender =
     [ "WriterAppender", "classlog4cxx_1_1WriterAppender.html#a1c20c11ea9f7595b63b8d05693d08bf0", null ],
     [ "WriterAppender", "classlog4cxx_1_1WriterAppender.html#ac650decade2f024c978aca17f94339b2", null ],
     [ "~WriterAppender", "classlog4cxx_1_1WriterAppender.html#a4b3d78b818fdd319866d5aed61c4d5f0", null ],
-    [ "activateOptions", "classlog4cxx_1_1WriterAppender.html#a053ee2475cd583314a8b7410621dffae", null ],
-    [ "activateOptions", "classlog4cxx_1_1WriterAppender.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "append", "classlog4cxx_1_1WriterAppender.html#a5cf4f35b10b1480d91667a0cb6d1285a", null ],
     [ "checkEntryConditions", "classlog4cxx_1_1WriterAppender.html#ae3e57b01ceb856933ad9008b7da2aa23", null ],
     [ "getEncoding", "classlog4cxx_1_1WriterAppender.html#a0a7936961e28c1d61469039193ae5482", null ],

@@ -3,7 +3,7 @@ var classlog4cxx_1_1net_1_1SMTPAppender =
     [ "SMTPAppender", "classlog4cxx_1_1net_1_1SMTPAppender.html#a69c9e4f5eafb8cd2e06c32f16078d769", null ],
     [ "SMTPAppender", "classlog4cxx_1_1net_1_1SMTPAppender.html#ae3f635709d629d89372568808c809eed", null ],
     [ "~SMTPAppender", "classlog4cxx_1_1net_1_1SMTPAppender.html#afa6351dfb71749765d253844e6eec83b", null ],
-    [ "activateOptions", "classlog4cxx_1_1net_1_1SMTPAppender.html#aee713733c5824f29797946be822a6600", null ],
+    [ "activateOptions", "classlog4cxx_1_1net_1_1SMTPAppender.html#a6505577a9d3999364c463592052b73a7", null ],
     [ "activateOptions", "classlog4cxx_1_1net_1_1SMTPAppender.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "append", "classlog4cxx_1_1net_1_1SMTPAppender.html#a8b9120e5ab994c4b42779427b1dd823d", null ],
     [ "getBcc", "classlog4cxx_1_1net_1_1SMTPAppender.html#addf38cf415a9a211238a4349e0973bd5", null ],

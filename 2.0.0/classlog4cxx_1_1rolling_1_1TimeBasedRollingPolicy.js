@@ -2,7 +2,7 @@ var classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy =
 [
     [ "TimeBasedRollingPolicy", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#a72ec601f881e05d749caffec7bb58541", null ],
     [ "~TimeBasedRollingPolicy", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#af8b48c1c92deb18f55c311375b9a5a38", null ],
-    [ "activateOptions", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#ae011b9a18346ac49bad8c66052265b0f", null ],
+    [ "activateOptions", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#ab86259f26f98e32ca6d09ea9a51761b2", null ],
     [ "activateOptions", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#a069a811a37097a1979ed9028c5b4a712", null ],
     [ "getFormatSpecifiers", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#abec5df3abe49f06be3067c497afb385d", null ],
     [ "initialize", "classlog4cxx_1_1rolling_1_1TimeBasedRollingPolicy.html#a49be9f8f3534293d220f6fccbb6f5ab8", null ],

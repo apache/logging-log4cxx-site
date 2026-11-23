@@ -6,7 +6,7 @@ var classlog4cxx_1_1db_1_1ODBCAppender =
     [ "SQLSMALLINT", "classlog4cxx_1_1db_1_1ODBCAppender.html#afdb0963e7491d745d51a1957930bf922", null ],
     [ "ODBCAppender", "classlog4cxx_1_1db_1_1ODBCAppender.html#a0e3297ea1ce2e6fe69262b70f288d70a", null ],
     [ "~ODBCAppender", "classlog4cxx_1_1db_1_1ODBCAppender.html#ad64ec638194e019b247c9f0c781d8c5d", null ],
-    [ "activateOptions", "classlog4cxx_1_1db_1_1ODBCAppender.html#aeb05a79f9fb2fb1ce22210026511a072", null ],
+    [ "activateOptions", "classlog4cxx_1_1db_1_1ODBCAppender.html#a922a8d95a6683056104658cbfac5e96e", null ],
     [ "append", "classlog4cxx_1_1db_1_1ODBCAppender.html#a4f8d772e9193125702a7f6dbd016110d", null ],
     [ "closeConnection", "classlog4cxx_1_1db_1_1ODBCAppender.html#a2d07254cf0f1e7118652a5c044bc643c", null ],
     [ "flushBuffer", "classlog4cxx_1_1db_1_1ODBCAppender.html#a090a90785de7a0d635a4b6b94ecf2608", null ],

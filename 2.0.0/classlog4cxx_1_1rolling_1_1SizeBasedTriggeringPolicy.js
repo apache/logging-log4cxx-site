@@ -1,7 +1,7 @@
 var classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy =
 [
     [ "SizeBasedTriggeringPolicy", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#a6d7931eab2f02c13895be6e7b045c992", null ],
-    [ "activateOptions", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#a5426bd77fb2ac6d95ab2be0bed941af9", null ],
+    [ "activateOptions", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#aaa866118563b2951904f26865ebbedac", null ],
     [ "getMaxFileSize", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#ad11229f5379f5097b62838a61ca84f1b", null ],
     [ "isTriggeringEvent", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#a2972b4bb745a16f52e8b25a7ff191f90", null ],
     [ "setMaxFileSize", "classlog4cxx_1_1rolling_1_1SizeBasedTriggeringPolicy.html#a2cd1f0fe1c82f52b3ac7f36f5cbf7914", null ],

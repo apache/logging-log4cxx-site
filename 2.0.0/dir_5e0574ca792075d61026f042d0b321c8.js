@@ -23,6 +23,7 @@ var dir_5e0574ca792075d61026f042d0b321c8 =
     [ "ndcpatternconverter.h", "ndcpatternconverter_8h.html", "ndcpatternconverter_8h" ],
     [ "patternconverter.h", "patternconverter_8h.html", "patternconverter_8h" ],
     [ "patternparser.h", "patternparser_8h.html", "patternparser_8h" ],
+    [ "processidpatternconverter.h", "processidpatternconverter_8h.html", "processidpatternconverter_8h" ],
     [ "propertiespatternconverter.h", "propertiespatternconverter_8h.html", "propertiespatternconverter_8h" ],
     [ "relativetimepatternconverter.h", "relativetimepatternconverter_8h.html", "relativetimepatternconverter_8h" ],
     [ "shortfilelocationpatternconverter.h", "shortfilelocationpatternconverter_8h.html", "shortfilelocationpatternconverter_8h" ],

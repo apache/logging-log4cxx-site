@@ -143,15 +143,16 @@ Inheritance diagram for log4cxx::spi::Filter:</div>
 <area href="classlog4cxx_1_1spi_1_1OptionHandler.html" title="A string based interface to configure package components." alt="log4cxx::spi::OptionHandler" shape="rect" coords="0,56,196,80"/>
 <area href="classlog4cxx_1_1helpers_1_1Object.html" title="base class for java-like objects." alt="log4cxx::helpers::Object" shape="rect" coords="0,0,196,24"/>
 <area href="classlog4cxx_1_1filter_1_1AndFilter.html" title="A filter that &#39;and&#39;s the results of any number of contained filters together." alt="log4cxx::filter::AndFilter" shape="rect" coords="206,168,402,192"/>
-<area href="classlog4cxx_1_1filter_1_1DenyAllFilter.html" title="This filter drops all logging events." alt="log4cxx::filter::DenyAllFilter" shape="rect" coords="206,224,402,248"/>
-<area href="classlog4cxx_1_1filter_1_1ExpressionFilter.html" title="A filter supporting complex expressions - supports both infix and postfix expressions (infix expressi..." alt="log4cxx::filter::ExpressionFilter" shape="rect" coords="206,280,402,304"/>
-<area href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html" title="This is a very simple filter based on level matching." alt="log4cxx::filter::LevelMatchFilter" shape="rect" coords="206,336,402,360"/>
-<area href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html" title="This is a very simple filter based on level matching, which can be used to reject messages with prior..." alt="log4cxx::filter::LevelRangeFilter" shape="rect" coords="206,392,402,416"/>
-<area href="classlog4cxx_1_1filter_1_1LocationInfoFilter.html" title="When location information is available, individual log statements can be turned on or off depending o..." alt="log4cxx::filter::LocationInfoFilter" shape="rect" coords="206,448,402,472"/>
-<area href="classlog4cxx_1_1filter_1_1LoggerMatchFilter.html" title="This is a very simple filter based on logger name matching." alt="log4cxx::filter::LoggerMatchFilter" shape="rect" coords="206,504,402,528"/>
-<area href="classlog4cxx_1_1filter_1_1MapFilter.html" title="A Filter that operates on the current thread&#39;s MDC map." alt="log4cxx::filter::MapFilter" shape="rect" coords="206,560,402,584"/>
-<area href="classlog4cxx_1_1filter_1_1PropertyFilter.html" title="NOTE: This filter modifies logging events by adding properties to the event." alt="log4cxx::filter::PropertyFilter" shape="rect" coords="206,616,402,640"/>
-<area href="classlog4cxx_1_1filter_1_1StringMatchFilter.html" title="This is a very simple filter based on string matching." alt="log4cxx::filter::StringMatchFilter" shape="rect" coords="206,672,402,696"/>
+<area href="classlog4cxx_1_1filter_1_1BurstFilter.html" title="A filter that limits the rate at which logging events are passed on, so a burst of logging requests (..." alt="log4cxx::filter::BurstFilter" shape="rect" coords="206,224,402,248"/>
+<area href="classlog4cxx_1_1filter_1_1DenyAllFilter.html" title="This filter drops all logging events." alt="log4cxx::filter::DenyAllFilter" shape="rect" coords="206,280,402,304"/>
+<area href="classlog4cxx_1_1filter_1_1ExpressionFilter.html" title="A filter supporting complex expressions - supports both infix and postfix expressions (infix expressi..." alt="log4cxx::filter::ExpressionFilter" shape="rect" coords="206,336,402,360"/>
+<area href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html" title="This is a very simple filter based on level matching." alt="log4cxx::filter::LevelMatchFilter" shape="rect" coords="206,392,402,416"/>
+<area href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html" title="This is a very simple filter based on level matching, which can be used to reject messages with prior..." alt="log4cxx::filter::LevelRangeFilter" shape="rect" coords="206,448,402,472"/>
+<area href="classlog4cxx_1_1filter_1_1LocationInfoFilter.html" title="When location information is available, individual log statements can be turned on or off depending o..." alt="log4cxx::filter::LocationInfoFilter" shape="rect" coords="206,504,402,528"/>
+<area href="classlog4cxx_1_1filter_1_1LoggerMatchFilter.html" title="This is a very simple filter based on logger name matching." alt="log4cxx::filter::LoggerMatchFilter" shape="rect" coords="206,560,402,584"/>
+<area href="classlog4cxx_1_1filter_1_1MapFilter.html" title="A Filter that operates on the current thread&#39;s MDC map." alt="log4cxx::filter::MapFilter" shape="rect" coords="206,616,402,640"/>
+<area href="classlog4cxx_1_1filter_1_1PropertyFilter.html" title="NOTE: This filter modifies logging events by adding properties to the event." alt="log4cxx::filter::PropertyFilter" shape="rect" coords="206,672,402,696"/>
+<area href="classlog4cxx_1_1filter_1_1StringMatchFilter.html" title="This is a very simple filter based on string matching." alt="log4cxx::filter::StringMatchFilter" shape="rect" coords="206,728,402,752"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -169,8 +170,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:abd53136422fb73d7a494f5133110a94f" id="r_abd53136422fb73d7a494f5133110a94f"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#abd53136422fb73d7a494f5133110a94f">~Filter</a> ()</td></tr>
 <tr class="memitem:a20cf9ae893ad38a1a8e87c780b2d9a95" id="r_a20cf9ae893ad38a1a8e87c780b2d9a95"><td class="memItemLeft"><a class="el" href="namespacelog4cxx_1_1spi.html#a98940dd5338fd77ed3018e8ad9d5ac97">log4cxx::spi::FilterPtr</a>&#160;</td><td class="memItemRight"><a class="el" href="#a20cf9ae893ad38a1a8e87c780b2d9a95">getNext</a> () const</td></tr>
 <tr class="memitem:abb49a7ccff8b3faf2004f0003d0b4cd0" id="r_abb49a7ccff8b3faf2004f0003d0b4cd0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb49a7ccff8b3faf2004f0003d0b4cd0">setNext</a> (const <a class="el" href="namespacelog4cxx_1_1spi.html#a98940dd5338fd77ed3018e8ad9d5ac97">log4cxx::spi::FilterPtr</a> &amp;newNext)</td></tr>
-<tr class="memitem:a6bde53fffc1f998a525c624f7e552207" id="r_a6bde53fffc1f998a525c624f7e552207"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6bde53fffc1f998a525c624f7e552207">activateOptions</a> () override</td></tr>
-<tr class="memdesc:a6bde53fffc1f998a525c624f7e552207"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
+<tr class="memitem:a02c3cba695c50ac4638d0e9b49336a13" id="r_a02c3cba695c50ac4638d0e9b49336a13"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a02c3cba695c50ac4638d0e9b49336a13">activateOptions</a> () override</td></tr>
+<tr class="memdesc:a02c3cba695c50ac4638d0e9b49336a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activate the options that were previously set with calls to option setters.     <br /></td></tr>
 <tr class="memitem:a82c43817f2c01efdf5b17408ae50e2d2" id="r_a82c43817f2c01efdf5b17408ae50e2d2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82c43817f2c01efdf5b17408ae50e2d2">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:a82c43817f2c01efdf5b17408ae50e2d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.     <br /></td></tr>
 <tr class="memitem:a6a3337f691982f4d81b242abc177c7ba" id="r_a6a3337f691982f4d81b242abc177c7ba"><td class="memItemLeft">virtual <a class="el" href="#aa59a54ffa01e4cc1635734a251afd5ee">FilterDecision</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6a3337f691982f4d81b242abc177c7ba">decide</a> (const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">LoggingEventPtr</a> &amp;event) const =0</td></tr>
@@ -279,8 +280,8 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a6bde53fffc1f998a525c624f7e552207" name="a6bde53fffc1f998a525c624f7e552207"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bde53fffc1f998a525c624f7e552207">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
+<a id="a02c3cba695c50ac4638d0e9b49336a13" name="a02c3cba695c50ac4638d0e9b49336a13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02c3cba695c50ac4638d0e9b49336a13">&#9670;&#160;</a></span>activateOptions() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -289,7 +290,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::spi::Filter::activateOptions </td>
+          <td class="memname">bool log4cxx::spi::Filter::activateOptions </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -305,7 +306,7 @@ Public Member Functions</h2></td></tr>
 <p>Activate the options that were previously set with calls to option setters.    </p>
 <p>No action is performed in this implementation. </p>
 
-<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler</a>.</p>
+<p>Implements <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler</a>.</p>
 
 </div>
 </div>
@@ -316,7 +317,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a1ee75324fb1c8df55780d17ec53e457a">log4cxx::spi::OptionHandler::activateOptions</a> </td>
+          <td class="memname">void <a class="el" href="classlog4cxx_1_1spi_1_1OptionHandler.html#a4896851db0be1a0dc3eb878df50387a3">log4cxx::spi::OptionHandler::activateOptions</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -324,7 +325,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000041">Deprecated</a></b></dt><dd>This function is deprecated and will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a6bde53fffc1f998a525c624f7e552207" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000042">Deprecated</a></b></dt><dd>Use <a class="el" href="#a02c3cba695c50ac4638d0e9b49336a13" title="Activate the options that were previously set with calls to option setters.">activateOptions()</a> without parameters instead</dd></dl>
 
 </div>
 </div>
@@ -359,7 +360,7 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The decision of the filter. </dd></dl>
 
-<p>Implemented in <a class="el" href="classlog4cxx_1_1filter_1_1AndFilter.html#a3710e7947be6c868737c7005dd0502c1">log4cxx::filter::AndFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1DenyAllFilter.html#ae494b059b9fa0eceee9db6409eae1712">log4cxx::filter::DenyAllFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1ExpressionFilter.html#a3dd8f89261150603e9dba293c5e14a93">log4cxx::filter::ExpressionFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html#a0cd04f3e71ca6aab9e05e7795a06fd4b">log4cxx::filter::LevelMatchFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html#a6506f8fa0293de88302f06809f39fb2a">log4cxx::filter::LevelRangeFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LocationInfoFilter.html#a05efdc3b523e1ca9b4d7f961dddb329d">log4cxx::filter::LocationInfoFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LoggerMatchFilter.html#a0ccb2612e97fade7bc4083176529d497">log4cxx::filter::LoggerMatchFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1MapFilter.html#a8d1b3f8e4b2c4ab5556a64c8a70220f3">log4cxx::filter::MapFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1PropertyFilter.html#ab4843f6305106986979f3c1a3dda2736">log4cxx::filter::PropertyFilter</a>, and <a class="el" href="classlog4cxx_1_1filter_1_1StringMatchFilter.html#a75c8cf9560ce284fba55c2bd4c7a46f0">log4cxx::filter::StringMatchFilter</a>.</p>
+<p>Implemented in <a class="el" href="classlog4cxx_1_1filter_1_1AndFilter.html#a3710e7947be6c868737c7005dd0502c1">log4cxx::filter::AndFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1BurstFilter.html#a3e3bf1596d8080b1faa55c3fb95b74e1">log4cxx::filter::BurstFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1DenyAllFilter.html#ae494b059b9fa0eceee9db6409eae1712">log4cxx::filter::DenyAllFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1ExpressionFilter.html#a3dd8f89261150603e9dba293c5e14a93">log4cxx::filter::ExpressionFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LevelMatchFilter.html#a0cd04f3e71ca6aab9e05e7795a06fd4b">log4cxx::filter::LevelMatchFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LevelRangeFilter.html#a6506f8fa0293de88302f06809f39fb2a">log4cxx::filter::LevelRangeFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LocationInfoFilter.html#a05efdc3b523e1ca9b4d7f961dddb329d">log4cxx::filter::LocationInfoFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1LoggerMatchFilter.html#a0ccb2612e97fade7bc4083176529d497">log4cxx::filter::LoggerMatchFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1MapFilter.html#a8d1b3f8e4b2c4ab5556a64c8a70220f3">log4cxx::filter::MapFilter</a>, <a class="el" href="classlog4cxx_1_1filter_1_1PropertyFilter.html#ab4843f6305106986979f3c1a3dda2736">log4cxx::filter::PropertyFilter</a>, and <a class="el" href="classlog4cxx_1_1filter_1_1StringMatchFilter.html#a75c8cf9560ce284fba55c2bd4c7a46f0">log4cxx::filter::StringMatchFilter</a>.</p>
 
 </div>
 </div>
