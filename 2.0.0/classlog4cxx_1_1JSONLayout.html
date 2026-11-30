@@ -169,7 +169,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6a81ab4747dd1aea4fedb67f57b72d19" id="r_a6a81ab4747dd1aea4fedb67f57b72d19"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6a81ab4747dd1aea4fedb67f57b72d19">setOption</a> (const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;option, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;value) override</td></tr>
 <tr class="memdesc:a6a81ab4747dd1aea4fedb67f57b72d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to set <code>option</code> to <code>value</code>.     <br /></td></tr>
 <tr class="memitem:a260ed8e15d11debb4044251755b99a5a" id="r_a260ed8e15d11debb4044251755b99a5a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a260ed8e15d11debb4044251755b99a5a">format</a> (<a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;output, const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a> &amp;event) const override</td></tr>
-<tr class="memdesc:a260ed8e15d11debb4044251755b99a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append the attributes of <code>event</code> as a JSON map onto <code>output</code>.  <br /></td></tr>
+<tr class="memdesc:a260ed8e15d11debb4044251755b99a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append the attributes of <code>event</code> as a JSON dictionary onto <code>output</code>.  <br /></td></tr>
 <tr class="memitem:a7a9c838e85d588be32803cbbf302504c" id="r_a7a9c838e85d588be32803cbbf302504c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7a9c838e85d588be32803cbbf302504c">ignoresThrowable</a> () const override</td></tr>
 <tr class="memdesc:a7a9c838e85d588be32803cbbf302504c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The JSON layout handles the throwable contained in logging events.  <br /></td></tr>
 <tr class="memitem:aec270a094df8494e8117c69cee426de9" id="r_aec270a094df8494e8117c69cee426de9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aec270a094df8494e8117c69cee426de9">format</a> (<a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;output, const <a class="el" href="namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c">spi::LoggingEventPtr</a> &amp;event, <a class="el" href="classlog4cxx_1_1helpers_1_1Pool.html">helpers::Pool</a> &amp;p) const</td></tr>
@@ -210,6 +210,27 @@ Protected Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This layout outputs events in a JSON dictionary. </p>
+<p>The dictionary contain the following fields:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Field  </th><th class="markdownTableHeadNone">Content  </th><th class="markdownTableHeadNone">Included  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">timestamp  </td><td class="markdownTableBodyNone">The local time at the event request with millisecond precision, e.g. <code>2026-11-23 13:55:30,123</code>  </td><td class="markdownTableBodyNone">always  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">thread  </td><td class="markdownTableBodyNone">The name of the thread that made the logging request (or its identifier when the name is not available)  </td><td class="markdownTableBodyNone">when the <b>ThreadInfo</b> option is true  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">level  </td><td class="markdownTableBodyNone">The event level, e.g. <code>INFO</code>  </td><td class="markdownTableBodyNone">always  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">logger  </td><td class="markdownTableBodyNone">The logger name  </td><td class="markdownTableBodyNone">always  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">message  </td><td class="markdownTableBodyNone">The rendered message  </td><td class="markdownTableBodyNone">always  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">context_map  </td><td class="markdownTableBodyNone">A JSON dictionary containing the keys and values in the mapped diagnostic context (<a class="el" href="classlog4cxx_1_1MDC.html" title="A Mapped Diagnostic Context, or MDC in short, is an instrument for distinguishing interleaved log out...">MDC</a>)  </td><td class="markdownTableBodyNone">when the <a class="el" href="classlog4cxx_1_1MDC.html" title="A Mapped Diagnostic Context, or MDC in short, is an instrument for distinguishing interleaved log out...">MDC</a> is not empty  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">context_stack  </td><td class="markdownTableBodyNone">A JSON array containing the nested diagnostic context (<a class="el" href="classlog4cxx_1_1NDC.html" title="A Nested Diagnostic Context, or NDC in short, is an instrument to distinguish interleaved log output ...">NDC</a>)  </td><td class="markdownTableBodyNone">when the <a class="el" href="classlog4cxx_1_1NDC.html" title="A Nested Diagnostic Context, or NDC in short, is an instrument to distinguish interleaved log output ...">NDC</a> is not empty  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">location_info  </td><td class="markdownTableBodyNone">A JSON dictionary containing the keys "file", "line", "class" and "method" with values indicating the source location of the logging request  </td><td class="markdownTableBodyNone">when the <b>LocationInfo</b> option is true  </td></tr>
+</table>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8d260eb3e05d2b25498ec37deee12454" name="a8d260eb3e05d2b25498ec37deee12454"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8d260eb3e05d2b25498ec37deee12454">&#9670;&#160;</a></span>JSONLayout()</h2>
@@ -448,7 +469,7 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Append the attributes of <code>event</code> as a JSON map onto <code>output</code>. </p>
+<p>Append the attributes of <code>event</code> as a JSON dictionary onto <code>output</code>. </p>
 
 <p>Implements <a class="el" href="classlog4cxx_1_1Layout.html#ab3cac008e4bfb52645b706ed669b9c8a">log4cxx::Layout</a>.</p>
 
@@ -478,7 +499,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000025">Deprecated</a></b></dt><dd>Backward compatability support will be removed in a future version. </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000026">Deprecated</a></b></dt><dd>Use <a class="el" href="#a260ed8e15d11debb4044251755b99a5a" title="Append the attributes of event as a JSON map onto output.">format()</a> without a Pool parameter instead</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000026">Deprecated</a></b></dt><dd>Use <a class="el" href="#a260ed8e15d11debb4044251755b99a5a" title="Append the attributes of event as a JSON dictionary onto output.">format()</a> without a Pool parameter instead</dd></dl>
 
 </div>
 </div>

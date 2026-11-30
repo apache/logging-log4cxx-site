@@ -9,11 +9,13 @@ var classlog4cxx_1_1net_1_1TelnetAppender =
     [ "getHostname", "classlog4cxx_1_1net_1_1TelnetAppender.html#a1f57a9a7818041f012801914865d30d4", null ],
     [ "getMaxConnections", "classlog4cxx_1_1net_1_1TelnetAppender.html#aeb84b34cc07655387e3b8e396dd70e5c", null ],
     [ "getPort", "classlog4cxx_1_1net_1_1TelnetAppender.html#a8c0dd98a183021f805798de542c9e5b1", null ],
+    [ "getSocketSubclass", "classlog4cxx_1_1net_1_1TelnetAppender.html#a8bd602dffef5c08b7d75bef47e0a35dc", null ],
     [ "setEncoding", "classlog4cxx_1_1net_1_1TelnetAppender.html#a90bce24b5449af06cd03d2d18c81d32a", null ],
     [ "setHostname", "classlog4cxx_1_1net_1_1TelnetAppender.html#a950c6e822d918c972b33f7df0c5473ef", null ],
     [ "setMaxConnections", "classlog4cxx_1_1net_1_1TelnetAppender.html#a9a57610063809481b25fe72cacac527d", null ],
     [ "setNonBlocking", "classlog4cxx_1_1net_1_1TelnetAppender.html#aec081ecc153ece2ecc2e20087a5972fc", null ],
     [ "setOption", "classlog4cxx_1_1net_1_1TelnetAppender.html#a82baa915d3520f409f3f16b351014b2d", null ],
     [ "setPort", "classlog4cxx_1_1net_1_1TelnetAppender.html#abe4dac6084def50abb047f4818bdf3a4", null ],
-    [ "setReuseAddress", "classlog4cxx_1_1net_1_1TelnetAppender.html#a300388b397a143af83c64eb1ebdf992f", null ]
+    [ "setReuseAddress", "classlog4cxx_1_1net_1_1TelnetAppender.html#a300388b397a143af83c64eb1ebdf992f", null ],
+    [ "setSocketSubclass", "classlog4cxx_1_1net_1_1TelnetAppender.html#a17be0cee157ebd4b427ac220b02df04b", null ]
 ];

@@ -128,8 +128,7 @@ var menudata={children:[
 {text:"e",url:"globals.html#index_e"},
 {text:"i",url:"globals.html#index_i"},
 {text:"l",url:"globals.html#index_l"},
-{text:"o",url:"globals.html#index_o"},
-{text:"s",url:"globals.html#index_s"}]},
+{text:"o",url:"globals.html#index_o"}]},
 {text:"Functions",url:"globals_func.html"},
 {text:"Typedefs",url:"globals_type.html"},
 {text:"Macros",url:"globals_defs.html",children:[
@@ -137,8 +136,7 @@ var menudata={children:[
 {text:"d",url:"globals_defs.html#index_d"},
 {text:"e",url:"globals_defs.html#index_e"},
 {text:"i",url:"globals_defs.html#index_i"},
-{text:"l",url:"globals_defs.html#index_l"},
-{text:"s",url:"globals_defs.html#index_s"}]}]}]},
+{text:"l",url:"globals_defs.html#index_l"}]}]}]},
 {text:"Examples",url:"examples.html"}]},
 {text:"Other Information",url:"usergroup1.html",children:[
 {text:"Source code repository",url:"^https://github.com/apache/logging-log4cxx"},
