@@ -231,7 +231,10 @@ Protected Member Functions</h2></td></tr>
 <p class="endtd"></p>
 </td></tr>
 <tr>
-<td align="center"><b>d</b></td><td>Used to output the date of the logging event. The date conversion specifier may be followed by a set of braces containing a date and time pattern string compatible with java.text.SimpleDateFormat, <em>ABSOLUTE</em>, <em>DATE</em> or <em>ISO8601</em>. For example, <b>d{HH:mm:ss,SSS}</b>, <b>d{dd&#160;MMM&#160;yyyy&#160;HH:mm:ss,SSS}</b> or <b>d{DATE}</b>. If no date format specifier is given then ISO8601 format is assumed. </td></tr>
+<td align="center"><b>d</b></td><td><p class="starttd">Used to output the date of the logging event. The date conversion specifier may be followed by a set of braces containing a date and time pattern string compatible with java.text.SimpleDateFormat, <em>ABSOLUTE</em>, <em>DATE</em>, <em>ISO8601</em>, <em>UNIX</em> or <em>UNIX_MILLIS</em>. For example, <b>%d{HH:mm:ss,SSS}</b>, <b>%d{dd&#160;MMM&#160;yyyy&#160;HH:mm:ss,SSS}</b> or <b>%d{DATE}</b>. If no date format specifier is given then ISO8601 format is assumed. </p>
+<p class="intertd"><b>%d{UNIX}</b> outputs the number of seconds and <b>%d{UNIX_MILLIS}</b> the number of milliseconds elapsed since 1970-01-01T00:00:00Z (the Unix epoch). </p>
+<p class="endtd"></p>
+</td></tr>
 <tr>
 <td align="center"><b>f</b></td><td>Used to output the short file name where the logging request was issued. </td></tr>
 <tr>
@@ -256,7 +259,18 @@ Protected Member Functions</h2></td></tr>
 <p class="endtd"></p>
 </td></tr>
 <tr>
-<td align="center"><b>p</b></td><td>Used to output the level of the logging event.</td></tr>
+<td align="center"><p class="starttd"><b>p</b></p>
+<p class="intertd"><b>level</b></p>
+<p class="endtd"></p>
+</td><td><p class="starttd">Used to output the level of the logging event. The <b>p</b> conversion specifier can be optionally followed by a set of braces containing a comma separated list of <em>name</em>=<em>value</em> options:</p><ul>
+<li><code>length=</code><em>n</em> outputs at most the first <em>n</em> characters of the level name.</li>
+<li><code>lowerCase=true</code> outputs the level name in lower case.</li>
+<li><em>LEVEL</em>=<em>label</em> outputs <em>label</em> instead of the name of the <em>LEVEL</em> level (TRACE, DEBUG, INFO, WARN, ERROR or FATAL). The <code>length</code> and <code>lowerCase</code> options do not change a label.</li>
+</ul>
+<p class="intertd"></p>
+<p class="intertd">For example, <b>%p{WARN=Warning, length=1}</b> outputs "Warning" for a WARN event, "E" for an ERROR event and "I" for an INFO event, while <b>%p{lowerCase=true}</b> outputs "warn", "error" and "info". </p>
+<p class="endtd"></p>
+</td></tr>
 <tr>
 <td align="center"><p class="starttd"><b>pid</b></p>
 <p class="intertd"><b>processId</b></p>
@@ -303,10 +317,11 @@ Protected Member Functions</h2></td></tr>
 <tr>
 <td align="center"><b>%</b></td><td>The sequence %% outputs a single percent sign.</td></tr>
 </table>
-<p>By default the relevant information is output as is. However, with the aid of format modifiers it is possible to change the minimum field width, the maximum field width and justification. </p>
+<p>By default the relevant information is output as is. However, with the aid of format modifiers it is possible to change the minimum field width, the maximum field width, justification and the end from which an oversized value is truncated. </p>
 <p>The optional format modifier is placed between the percent sign and the conversion character. </p>
 <p>The first optional format modifier is the <em>left justification flag</em> which is just the minus (-) character. Then comes the optional <em>minimum field width</em> modifier. This is a 1 to 3 decimal digit constant that represents the minimum number of characters to output. If the data item requires fewer characters, it is padded on either the left or the right until the minimum width is reached. The default is to pad on the left (right justify) but you can specify right padding with the left justification flag. The padding character is space. If the data item is larger than the minimum field width, the field is expanded to accommodate the data. The value is never truncated. </p>
 <p>This behavior can be changed using the <em>maximum field width</em> modifier which is designated by a period followed by a 1 to 3 decimal digit constant. If the data item is longer than the maximum field, then the extra characters are removed from the <em>beginning</em> of the data item and not from the end. For example, it the maximum field width is eight and the data item is ten characters long, then the first two characters of the data item are dropped. This behavior deviates from the printf function in C where truncation is done from the end. </p>
+<p>Truncation from the end is possible by appending a minus character right after the period. In that case, if the maximum field width is eight and the data item is ten characters long, then the last two characters of the data item are dropped. For example, <b>%.-1p</b> outputs only the first character of the level name and <b>%.-200m</b> outputs at most the first 200 characters of the message. </p>
 <p>Below are various format modifier examples for the logger conversion specifier.</p>
 <table border="1" cellpadding="8">
 <tr>
@@ -321,6 +336,10 @@ Protected Member Functions</h2></td></tr>
 <td align="center">%20.30c</td><td align="center">false</td><td align="center">20</td><td align="center">30</td><td>Left pad with spaces if the logger name is shorter than 20 characters. However, if logger name is longer than 30 characters, then truncate from the beginning. </td></tr>
 <tr>
 <td align="center">%-20.30c</td><td align="center">true</td><td align="center">20</td><td align="center">30</td><td>Right pad with spaces if the logger name is shorter than 20 characters. However, if logger name is longer than 30 characters, then truncate from the beginning. </td></tr>
+<tr>
+<td align="center">%.-30c</td><td align="center">NA</td><td align="center">none</td><td align="center">30</td><td>Truncate from the end if the logger name is longer than 30 characters.</td></tr>
+<tr>
+<td align="center">%-20.-30c</td><td align="center">true</td><td align="center">20</td><td align="center">30</td><td>Right pad with spaces if the logger name is shorter than 20 characters. However, if logger name is longer than 30 characters, then truncate from the end. </td></tr>
 </table>
 <p>Below are some examples of conversion patterns.</p>
 <p><b>%r [%t] %-5p %c %x - %m<br  />

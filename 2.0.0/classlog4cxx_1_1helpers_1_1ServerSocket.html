@@ -131,22 +131,47 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classlog4cxx_1
 <div class="contents">
 
 <p><code>#include &lt;<a class="el" href="serversocket_8h_source.html">serversocket.h</a>&gt;</code></p>
+<div class="dynheader">
+Inheritance diagram for log4cxx::helpers::ServerSocket:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="classlog4cxx_1_1helpers_1_1ServerSocket.png" usemap="#log4cxx_3A_3Ahelpers_3A_3AServerSocket_map" alt=""/>
+  <map id="log4cxx_3A_3Ahelpers_3A_3AServerSocket_map" name="log4cxx_3A_3Ahelpers_3A_3AServerSocket_map">
+<area href="classlog4cxx_1_1helpers_1_1Object.html" title="base class for java-like objects." alt="log4cxx::helpers::Object" shape="rect" coords="0,0,186,24"/>
+  </map>
+</div></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a305fc477d13faee9dd91fb2d48a0a5ba" id="r_a305fc477d13faee9dd91fb2d48a0a5ba"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a305fc477d13faee9dd91fb2d48a0a5ba">~ServerSocket</a> ()</td></tr>
+<tr class="memitem:a62998ea7b6ace35b8fa145d27a9d9205" id="r_a62998ea7b6ace35b8fa145d27a9d9205"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a62998ea7b6ace35b8fa145d27a9d9205">setAttributes</a> (int localPort, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;localAddress={})</td></tr>
+<tr class="memdesc:a62998ea7b6ace35b8fa145d27a9d9205"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>localPort</code> and the network at <code>localAddress</code> when accepting connections.  <br /></td></tr>
 <tr class="memitem:abb37037491ee288a484336ff353a92e7" id="r_abb37037491ee288a484336ff353a92e7"><td class="memItemLeft">virtual SocketPtr&#160;</td><td class="memItemRight"><a class="el" href="#abb37037491ee288a484336ff353a92e7">accept</a> ()=0</td></tr>
-<tr class="memdesc:abb37037491ee288a484336ff353a92e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listens for a connection to be made to this socket and accepts it.  <br /></td></tr>
-<tr class="memitem:ace7f93d6a0a5d3ba7fc54b168b9b1a22" id="r_ace7f93d6a0a5d3ba7fc54b168b9b1a22"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ace7f93d6a0a5d3ba7fc54b168b9b1a22">close</a> ()</td></tr>
-<tr class="memdesc:ace7f93d6a0a5d3ba7fc54b168b9b1a22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closes this socket.  <br /></td></tr>
+<tr class="memdesc:abb37037491ee288a484336ff353a92e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an open connection to a remote system or throw an exception.  <br /></td></tr>
+<tr class="memitem:a963c50e06da808d3a5bad22b4636540c" id="r_a963c50e06da808d3a5bad22b4636540c"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a963c50e06da808d3a5bad22b4636540c">is_open</a> ()=0</td></tr>
+<tr class="memdesc:a963c50e06da808d3a5bad22b4636540c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this available for use?  <br /></td></tr>
+<tr class="memitem:a2e6a21170906e55a654f6b45896cda2d" id="r_a2e6a21170906e55a654f6b45896cda2d"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a2e6a21170906e55a654f6b45896cda2d">open</a> ()=0</td></tr>
+<tr class="memdesc:a2e6a21170906e55a654f6b45896cda2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepare the socket to accept incoming network connections.  <br /></td></tr>
+<tr class="memitem:ad51c093acc55f35a18798d2e8c351870" id="r_ad51c093acc55f35a18798d2e8c351870"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad51c093acc55f35a18798d2e8c351870">close</a> ()=0</td></tr>
+<tr class="memdesc:ad51c093acc55f35a18798d2e8c351870"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make this unavailable for use.  <br /></td></tr>
 <tr class="memitem:a4f24f45a095f1dc3102c5a2f19794c1a" id="r_a4f24f45a095f1dc3102c5a2f19794c1a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4f24f45a095f1dc3102c5a2f19794c1a">getSoTimeout</a> () const</td></tr>
 <tr class="memdesc:a4f24f45a095f1dc3102c5a2f19794c1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrive setting for SO_TIMEOUT.  <br /></td></tr>
 <tr class="memitem:a8d5873a35f4debb144c66b45b829ff64" id="r_a8d5873a35f4debb144c66b45b829ff64"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8d5873a35f4debb144c66b45b829ff64">setSoTimeout</a> (int timeout)</td></tr>
 <tr class="memdesc:a8d5873a35f4debb144c66b45b829ff64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enable/disable SO_TIMEOUT with the specified timeout, in milliseconds.  <br /></td></tr>
+<tr class="memitem:a8deed5643ef80e40526d087f04ec8ddb" id="r_a8deed5643ef80e40526d087f04ec8ddb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8deed5643ef80e40526d087f04ec8ddb">getReuseAddress</a> ()</td></tr>
+<tr class="memdesc:a8deed5643ef80e40526d087f04ec8ddb"><td class="mdescLeft">&#160;</td><td class="mdescRight">The value of the SO_REUSEADDR attribute.  <br /></td></tr>
+<tr class="memitem:a2a6229f3190b439bbcc4ec5113f2a3e5" id="r_a2a6229f3190b439bbcc4ec5113f2a3e5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2a6229f3190b439bbcc4ec5113f2a3e5">setReuseAddress</a> (bool newValue)</td></tr>
+<tr class="memdesc:a2a6229f3190b439bbcc4ec5113f2a3e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>newValue</code> for the SO_REUSEADDR attribute.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classlog4cxx_1_1helpers_1_1Object"><td colspan="2">Public Member Functions inherited from <a class="el" href="classlog4cxx_1_1helpers_1_1Object.html">log4cxx::helpers::Object</a></td></tr>
+<tr class="memitem:a8ba23411233a652fac44a619e6356115 pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a8ba23411233a652fac44a619e6356115"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a8ba23411233a652fac44a619e6356115">~Object</a> ()</td></tr>
+<tr class="memitem:a581992e532894891e83b9afd605ca492 pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a581992e532894891e83b9afd605ca492"><td class="memItemLeft">virtual const <a class="el" href="classlog4cxx_1_1helpers_1_1Class.html">helpers::Class</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a581992e532894891e83b9afd605ca492">getClass</a> () const =0</td></tr>
+<tr class="memitem:a9dac08272167c9af4c7d81e9e205a9de pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a9dac08272167c9af4c7d81e9e205a9de"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a9dac08272167c9af4c7d81e9e205a9de">instanceof</a> (const <a class="el" href="classlog4cxx_1_1helpers_1_1Class.html">Class</a> &amp;clazz) const =0</td></tr>
+<tr class="memitem:a92a4c098274758a7b989be642b495d55 pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a92a4c098274758a7b989be642b495d55"><td class="memItemLeft">virtual const void *&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a92a4c098274758a7b989be642b495d55">cast</a> (const <a class="el" href="classlog4cxx_1_1helpers_1_1Class.html">Class</a> &amp;clazz) const =0</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a20306ec65d689c81cdcfda81efc514c5" id="r_a20306ec65d689c81cdcfda81efc514c5"><td class="memItemLeft">static ServerSocketUniquePtr&#160;</td><td class="memItemRight"><a class="el" href="#a20306ec65d689c81cdcfda81efc514c5">create</a> (int port, bool reuseAddress=false, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;hostname={})</td></tr>
+<tr class="memitem:a5c2a14eafd30a65c2e7b63562d019013" id="r_a5c2a14eafd30a65c2e7b63562d019013"><td class="memItemLeft">static ServerSocketUniquePtr&#160;</td><td class="memItemRight"><a class="el" href="#a5c2a14eafd30a65c2e7b63562d019013">create</a> (int localPort, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;localAddress={}, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;className={})</td></tr>
+<tr class="memdesc:a5c2a14eafd30a65c2e7b63562d019013"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <code>className</code> type socket, that will listen on <code>localPort</code> on the network at <code>localAddress</code>.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -227,12 +252,13 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Listens for a connection to be made to this socket and accepts it. </p>
+<p>Get an open connection to a remote system or throw an exception. </p>
+<p>A <a class="el" href="classlog4cxx_1_1helpers_1_1SocketTimeoutException.html" title="Signals that an I/O operation has been interrupted.">SocketTimeoutException</a> is thown to indicate the time expired while waiting. Other failure reasons may cause other exceptions (e.g. <a class="el" href="classlog4cxx_1_1helpers_1_1SocketException.html" title="Thrown to indicate that there is an error in the underlying protocol, such as a TCP error.">SocketException</a>) to be thrown. </p>
 
 </div>
 </div>
-<a id="ace7f93d6a0a5d3ba7fc54b168b9b1a22" name="ace7f93d6a0a5d3ba7fc54b168b9b1a22"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace7f93d6a0a5d3ba7fc54b168b9b1a22">&#9670;&#160;</a></span>close()</h2>
+<a id="ad51c093acc55f35a18798d2e8c351870" name="ad51c093acc55f35a18798d2e8c351870"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad51c093acc55f35a18798d2e8c351870">&#9670;&#160;</a></span>close()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -249,17 +275,17 @@ Protected Member Functions</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Closes this socket. </p>
+<p>Make this unavailable for use. </p>
 
 </div>
 </div>
-<a id="a20306ec65d689c81cdcfda81efc514c5" name="a20306ec65d689c81cdcfda81efc514c5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a20306ec65d689c81cdcfda81efc514c5">&#9670;&#160;</a></span>create()</h2>
+<a id="a5c2a14eafd30a65c2e7b63562d019013" name="a5c2a14eafd30a65c2e7b63562d019013"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c2a14eafd30a65c2e7b63562d019013">&#9670;&#160;</a></span>create()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -270,17 +296,17 @@ Protected Member Functions</h2></td></tr>
         <tr>
           <td class="memname">ServerSocketUniquePtr log4cxx::helpers::ServerSocket::create </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>port</em></span>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>localPort</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>reuseAddress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+          <td class="paramtype">const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>localAddress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>hostname</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>className</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -289,6 +315,29 @@ Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>A <code>className</code> type socket, that will listen on <code>localPort</code> on the network at <code>localAddress</code>. </p>
+<p>If <code>className</code> is empty, or not a registered <a class="el" href="classlog4cxx_1_1helpers_1_1ServerSocket.html">ServerSocket</a> sub-class, an APRServerSocket is returned.</p>
+<p>Call <a class="el" href="#a2e6a21170906e55a654f6b45896cda2d" title="Prepare the socket to accept incoming network connections.">open</a> on the result to prepare the socket to accept incoming network connections. </p>
+
+</div>
+</div>
+<a id="a8deed5643ef80e40526d087f04ec8ddb" name="a8deed5643ef80e40526d087f04ec8ddb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8deed5643ef80e40526d087f04ec8ddb">&#9670;&#160;</a></span>getReuseAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool log4cxx::helpers::ServerSocket::getReuseAddress </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The value of the SO_REUSEADDR attribute. </p>
 
 </div>
 </div>
@@ -308,6 +357,110 @@ Protected Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Retrive setting for SO_TIMEOUT. </p>
+
+</div>
+</div>
+<a id="a963c50e06da808d3a5bad22b4636540c" name="a963c50e06da808d3a5bad22b4636540c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a963c50e06da808d3a5bad22b4636540c">&#9670;&#160;</a></span>is_open()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool log4cxx::helpers::ServerSocket::is_open </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Is this available for use? </p>
+
+</div>
+</div>
+<a id="a2e6a21170906e55a654f6b45896cda2d" name="a2e6a21170906e55a654f6b45896cda2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e6a21170906e55a654f6b45896cda2d">&#9670;&#160;</a></span>open()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void log4cxx::helpers::ServerSocket::open </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Prepare the socket to accept incoming network connections. </p>
+
+</div>
+</div>
+<a id="a62998ea7b6ace35b8fa145d27a9d9205" name="a62998ea7b6ace35b8fa145d27a9d9205"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62998ea7b6ace35b8fa145d27a9d9205">&#9670;&#160;</a></span>setAttributes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void log4cxx::helpers::ServerSocket::setAttributes </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>localPort</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>localAddress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Use <code>localPort</code> and the network at <code>localAddress</code> when accepting connections. </p>
+
+</div>
+</div>
+<a id="a2a6229f3190b439bbcc4ec5113f2a3e5" name="a2a6229f3190b439bbcc4ec5113f2a3e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a6229f3190b439bbcc4ec5113f2a3e5">&#9670;&#160;</a></span>setReuseAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void log4cxx::helpers::ServerSocket::setReuseAddress </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>newValue</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Use <code>newValue</code> for the SO_REUSEADDR attribute. </p>
 
 </div>
 </div>

@@ -16,7 +16,7 @@ var searchData=
   ['only_13',['Licenses(direct dependencies only)',['../dependencies.html#autotoc_md8',1,'']]],
   ['onlyonceerrorhandler_14',['OnlyOnceErrorHandler',['../classlog4cxx_1_1helpers_1_1OnlyOnceErrorHandler.html',1,'log4cxx::helpers::OnlyOnceErrorHandler'],['../classlog4cxx_1_1helpers_1_1OnlyOnceErrorHandler.html#a0e15fe74cf59aefd15ba9e2b03bbbecb',1,'log4cxx::helpers::OnlyOnceErrorHandler::OnlyOnceErrorHandler()']]],
   ['onlyonceerrorhandler_2eh_15',['onlyonceerrorhandler.h',['../onlyonceerrorhandler_8h.html',1,'']]],
-  ['open_16',['open',['../classlog4cxx_1_1helpers_1_1Socket.html#ae7d63defb44f6e8adfc012bb22554044',1,'log4cxx::helpers::Socket']]],
+  ['open_16',['open',['../classlog4cxx_1_1helpers_1_1ServerSocket.html#a2e6a21170906e55a654f6b45896cda2d',1,'log4cxx::helpers::ServerSocket::open()'],['../classlog4cxx_1_1helpers_1_1Socket.html#ae7d63defb44f6e8adfc012bb22554044',1,'log4cxx::helpers::Socket::open()']]],
   ['open_5ffailure_17',['OPEN_FAILURE',['../namespacelog4cxx_1_1spi.html#ad2172977b3901348982aad48112cb740afde64cc2a1876ed7ccd62f748973b6a5',1,'log4cxx::spi']]],
   ['operator_20bool_18',['operator bool',['../classlog4cxx_1_1helpers_1_1LazyPtr.html#aab3e8712f855b282fdb01e955235c856',1,'log4cxx::helpers::LazyPtr::operator bool()'],['../classlog4cxx_1_1Optional.html#a9b96451d95390d3c3344d68d05ee2d6e',1,'log4cxx::Optional::operator bool()'],['../classlog4cxx_1_1LoggerInstancePtr.html#aa39634bf3d564978e91002f45fda072a',1,'log4cxx::LoggerInstancePtr::operator bool() const noexcept']]],
   ['operator_20const_20loggerptr_20_26_19',['operator const LoggerPtr &amp;',['../classlog4cxx_1_1LoggerInstancePtr.html#aec75b01806fa6dcf63e65ca271f6c55c',1,'log4cxx::LoggerInstancePtr']]],

@@ -5,12 +5,12 @@ var indexSectionsWithContent =
   2: "l",
   3: "1246abcdefghijlmnopqrstwxz",
   4: "_abcdefghijlmnoprstuvwxz~",
-  5: "adefimnoprtw",
+  5: "adefimnoprstw",
   6: "abcdefghiklmnoprstwx",
   7: "cefhtx",
   8: "abcdefgilnortuw",
   9: "hs",
-  10: "bdeils",
+  10: "bdeil",
   11: "lm",
   12: "0123456789abcdefghilmnopqrstuvwxyz"
 };

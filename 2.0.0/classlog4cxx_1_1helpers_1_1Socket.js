@@ -7,7 +7,7 @@ var classlog4cxx_1_1helpers_1_1Socket =
     [ "getPort", "classlog4cxx_1_1helpers_1_1Socket.html#a0b0808277d654ee6cae4dd0360a6e9ab", null ],
     [ "is_open", "classlog4cxx_1_1helpers_1_1Socket.html#a961018e5c7211f63945c5d4b8ec12f3f", null ],
     [ "open", "classlog4cxx_1_1helpers_1_1Socket.html#ae7d63defb44f6e8adfc012bb22554044", null ],
-    [ "setAttributes", "classlog4cxx_1_1helpers_1_1Socket.html#a0c3a28ae27f3d060a620c6d9c3ecdf2c", null ],
+    [ "setAttributes", "classlog4cxx_1_1helpers_1_1Socket.html#a3e0b5caafe0a3125bc2cf23f9aed9c68", null ],
     [ "setNonBlocking", "classlog4cxx_1_1helpers_1_1Socket.html#adc85afbd648e670d78ef828ea7ab3e5f", null ],
-    [ "write", "classlog4cxx_1_1helpers_1_1Socket.html#aeded48e0f14b68ea762125f158ac49cb", null ]
+    [ "write", "classlog4cxx_1_1helpers_1_1Socket.html#a24f625280c2e154faaf87021cebf385a", null ]
 ];

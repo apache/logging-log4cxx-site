@@ -95,6 +95,7 @@ var hierarchy =
       [ "log4cxx::helpers::ResourceBundle", "classlog4cxx_1_1helpers_1_1ResourceBundle.html", [
         [ "log4cxx::helpers::PropertyResourceBundle", "classlog4cxx_1_1helpers_1_1PropertyResourceBundle.html", null ]
       ] ],
+      [ "log4cxx::helpers::ServerSocket", "classlog4cxx_1_1helpers_1_1ServerSocket.html", null ],
       [ "log4cxx::helpers::SingletonHolder< T >", "classlog4cxx_1_1helpers_1_1SingletonHolder.html", null ],
       [ "log4cxx::helpers::Socket", "classlog4cxx_1_1helpers_1_1Socket.html", null ],
       [ "log4cxx::helpers::TimeZone", "classlog4cxx_1_1helpers_1_1TimeZone.html", null ],
@@ -240,7 +241,6 @@ var hierarchy =
     [ "log4cxx::helpers::Pool", "classlog4cxx_1_1helpers_1_1Pool.html", null ],
     [ "log4cxx::helpers::Properties", "classlog4cxx_1_1helpers_1_1Properties.html", null ],
     [ "log4cxx::config::PropertySetter", "classlog4cxx_1_1config_1_1PropertySetter.html", null ],
-    [ "log4cxx::helpers::ServerSocket", "classlog4cxx_1_1helpers_1_1ServerSocket.html", null ],
     [ "log4cxx::helpers::StrictMath", "classlog4cxx_1_1helpers_1_1StrictMath.html", null ],
     [ "log4cxx::helpers::StringHelper", "classlog4cxx_1_1helpers_1_1StringHelper.html", null ],
     [ "log4cxx::helpers::StringTokenizer", "classlog4cxx_1_1helpers_1_1StringTokenizer.html", null ],

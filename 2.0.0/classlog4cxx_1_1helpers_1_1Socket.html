@@ -147,21 +147,22 @@ Inheritance diagram for log4cxx::helpers::Socket:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a3d58894ec905e399fbc8ab609546fbcf" id="r_a3d58894ec905e399fbc8ab609546fbcf"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a3d58894ec905e399fbc8ab609546fbcf">~Socket</a> ()</td></tr>
-<tr class="memitem:aeded48e0f14b68ea762125f158ac49cb" id="r_aeded48e0f14b68ea762125f158ac49cb"><td class="memItemLeft">virtual size_t&#160;</td><td class="memItemRight"><a class="el" href="#aeded48e0f14b68ea762125f158ac49cb">write</a> (<a class="el" href="classlog4cxx_1_1helpers_1_1ByteBuffer.html">ByteBuffer</a> &amp;)=0</td></tr>
+<tr class="memitem:a24f625280c2e154faaf87021cebf385a" id="r_a24f625280c2e154faaf87021cebf385a"><td class="memItemLeft">virtual size_t&#160;</td><td class="memItemRight"><a class="el" href="#a24f625280c2e154faaf87021cebf385a">write</a> (<a class="el" href="classlog4cxx_1_1helpers_1_1ByteBuffer.html">ByteBuffer</a> &amp;data)=0</td></tr>
+<tr class="memdesc:a24f625280c2e154faaf87021cebf385a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Send the bytes of <code>data</code> to the remote system.  <br /></td></tr>
 <tr class="memitem:adc85afbd648e670d78ef828ea7ab3e5f" id="r_adc85afbd648e670d78ef828ea7ab3e5f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#adc85afbd648e670d78ef828ea7ab3e5f">setNonBlocking</a> (bool newValue)=0</td></tr>
-<tr class="memdesc:adc85afbd648e670d78ef828ea7ab3e5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>newValue</code> for the behaviour when the network buffer (on an accepted socket connection) is full.  <br /></td></tr>
+<tr class="memdesc:adc85afbd648e670d78ef828ea7ab3e5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>newValue</code> for the behaviour when the network buffer (on an established socket connection) is full.  <br /></td></tr>
 <tr class="memitem:ae7d63defb44f6e8adfc012bb22554044" id="r_ae7d63defb44f6e8adfc012bb22554044"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ae7d63defb44f6e8adfc012bb22554044">open</a> ()=0</td></tr>
-<tr class="memdesc:ae7d63defb44f6e8adfc012bb22554044"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open this socket.  <br /></td></tr>
+<tr class="memdesc:ae7d63defb44f6e8adfc012bb22554044"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establish a connection to the remote system or throw a <a class="el" href="classlog4cxx_1_1helpers_1_1ConnectException.html" title="Signals that an error occurred while attempting to connect a socket to a remote address and port.">ConnectException</a>.  <br /></td></tr>
 <tr class="memitem:a961018e5c7211f63945c5d4b8ec12f3f" id="r_a961018e5c7211f63945c5d4b8ec12f3f"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a961018e5c7211f63945c5d4b8ec12f3f">is_open</a> ()=0</td></tr>
 <tr class="memdesc:a961018e5c7211f63945c5d4b8ec12f3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this available for use?  <br /></td></tr>
 <tr class="memitem:a967d0b1936b22157cc7cab37475148a9" id="r_a967d0b1936b22157cc7cab37475148a9"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a967d0b1936b22157cc7cab37475148a9">close</a> ()=0</td></tr>
-<tr class="memdesc:a967d0b1936b22157cc7cab37475148a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Close this socket.  <br /></td></tr>
+<tr class="memdesc:a967d0b1936b22157cc7cab37475148a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make the socket unavailable for use.  <br /></td></tr>
 <tr class="memitem:ac979f9606e51dfab762da5024395bdee" id="r_ac979f9606e51dfab762da5024395bdee"><td class="memItemLeft">InetAddressPtr&#160;</td><td class="memItemRight"><a class="el" href="#ac979f9606e51dfab762da5024395bdee">getInetAddress</a> () const</td></tr>
-<tr class="memdesc:ac979f9606e51dfab762da5024395bdee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the value of this socket's address field.  <br /></td></tr>
+<tr class="memdesc:ac979f9606e51dfab762da5024395bdee"><td class="mdescLeft">&#160;</td><td class="mdescRight">The network address of the remote system.  <br /></td></tr>
 <tr class="memitem:a0b0808277d654ee6cae4dd0360a6e9ab" id="r_a0b0808277d654ee6cae4dd0360a6e9ab"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0b0808277d654ee6cae4dd0360a6e9ab">getPort</a> () const</td></tr>
-<tr class="memdesc:a0b0808277d654ee6cae4dd0360a6e9ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the value of this socket's port field.  <br /></td></tr>
-<tr class="memitem:a0c3a28ae27f3d060a620c6d9c3ecdf2c" id="r_a0c3a28ae27f3d060a620c6d9c3ecdf2c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0c3a28ae27f3d060a620c6d9c3ecdf2c">setAttributes</a> (const InetAddressPtr &amp;newAddress, int newPort)</td></tr>
-<tr class="memdesc:a0c3a28ae27f3d060a620c6d9c3ecdf2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>newAddress</code> and <code>newPort</code> as the destination.  <br /></td></tr>
+<tr class="memdesc:a0b0808277d654ee6cae4dd0360a6e9ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">The network port on the remote system.  <br /></td></tr>
+<tr class="memitem:a3e0b5caafe0a3125bc2cf23f9aed9c68" id="r_a3e0b5caafe0a3125bc2cf23f9aed9c68"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a3e0b5caafe0a3125bc2cf23f9aed9c68">setAttributes</a> (const InetAddressPtr &amp;newAddress, int newPort)</td></tr>
+<tr class="memdesc:a3e0b5caafe0a3125bc2cf23f9aed9c68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use <code>newAddress</code> and <code>newPort</code> as the targeted remote system.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classlog4cxx_1_1helpers_1_1Object"><td colspan="2">Public Member Functions inherited from <a class="el" href="classlog4cxx_1_1helpers_1_1Object.html">log4cxx::helpers::Object</a></td></tr>
 <tr class="memitem:a8ba23411233a652fac44a619e6356115 pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a8ba23411233a652fac44a619e6356115"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a8ba23411233a652fac44a619e6356115">~Object</a> ()</td></tr>
 <tr class="memitem:a581992e532894891e83b9afd605ca492 pub_methods_classlog4cxx_1_1helpers_1_1Object" id="r_a581992e532894891e83b9afd605ca492"><td class="memItemLeft">virtual const <a class="el" href="classlog4cxx_1_1helpers_1_1Class.html">helpers::Class</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1helpers_1_1Object.html#a581992e532894891e83b9afd605ca492">getClass</a> () const =0</td></tr>
@@ -171,7 +172,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad28b0108127f71ba60cce9f5028ad188" id="r_ad28b0108127f71ba60cce9f5028ad188"><td class="memItemLeft">static SocketUniquePtr&#160;</td><td class="memItemRight"><a class="el" href="#ad28b0108127f71ba60cce9f5028ad188">create</a> (const InetAddressPtr &amp;address, int port, const <a class="el" href="namespacelog4cxx.html#aa2308ed05fef2a1366066cb38b177e94">LogString</a> &amp;concreteClassName={})</td></tr>
-<tr class="memdesc:ad28b0108127f71ba60cce9f5028ad188"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a concrete instance of this class.  <br /></td></tr>
+<tr class="memdesc:ad28b0108127f71ba60cce9f5028ad188"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an instance of this class.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -255,7 +256,7 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Close this socket. </p>
+<p>Make the socket unavailable for use. </p>
 
 </div>
 </div>
@@ -291,7 +292,9 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Create a concrete instance of this class. </p>
+<p>Create an instance of this class. </p>
+<p>If <code>concreteClassName</code> is empty, or not a registered <a class="el" href="classlog4cxx_1_1helpers_1_1Socket.html" title="Abstract base class for an outgoing socket connection.">Socket</a> sub-class, an APRSocket is returned.</p>
+<p>Call <a class="el" href="#ae7d63defb44f6e8adfc012bb22554044" title="Establish a connection to the remote system or throw a ConnectException.">open</a> on the result to establish the network connection. </p>
 
 </div>
 </div>
@@ -310,7 +313,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the value of this socket's address field. </p>
+<p>The network address of the remote system. </p>
 
 </div>
 </div>
@@ -329,7 +332,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the value of this socket's port field. </p>
+<p>The network port on the remote system. </p>
 
 </div>
 </div>
@@ -383,18 +386,21 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Open this socket. </p>
+<p>Establish a connection to the remote system or throw a <a class="el" href="classlog4cxx_1_1helpers_1_1ConnectException.html" title="Signals that an error occurred while attempting to connect a socket to a remote address and port.">ConnectException</a>. </p>
 
 </div>
 </div>
-<a id="a0c3a28ae27f3d060a620c6d9c3ecdf2c" name="a0c3a28ae27f3d060a620c6d9c3ecdf2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c3a28ae27f3d060a620c6d9c3ecdf2c">&#9670;&#160;</a></span>setAttributes()</h2>
+<a id="a3e0b5caafe0a3125bc2cf23f9aed9c68" name="a3e0b5caafe0a3125bc2cf23f9aed9c68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e0b5caafe0a3125bc2cf23f9aed9c68">&#9670;&#160;</a></span>setAttributes()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void log4cxx::helpers::Socket::setAttributes </td>
+          <td class="memname">virtual void log4cxx::helpers::Socket::setAttributes </td>
           <td>(</td>
           <td class="paramtype">const InetAddressPtr &amp;</td>          <td class="paramname"><span class="paramname"><em>newAddress</em></span>, </td>
         </tr>
@@ -404,9 +410,14 @@ Protected Member Functions</h2></td></tr>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>newPort</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Use <code>newAddress</code> and <code>newPort</code> as the destination. </p>
+<p>Use <code>newAddress</code> and <code>newPort</code> as the targeted remote system. </p>
 
 </div>
 </div>
@@ -433,13 +444,13 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Use <code>newValue</code> for the behaviour when the network buffer (on an accepted socket connection) is full. </p>
+<p>Use <code>newValue</code> for the behaviour when the network buffer (on an established socket connection) is full. </p>
 <p>When true, an exception is thrown if the write would block. </p>
 
 </div>
 </div>
-<a id="aeded48e0f14b68ea762125f158ac49cb" name="aeded48e0f14b68ea762125f158ac49cb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeded48e0f14b68ea762125f158ac49cb">&#9670;&#160;</a></span>write()</h2>
+<a id="a24f625280c2e154faaf87021cebf385a" name="a24f625280c2e154faaf87021cebf385a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24f625280c2e154faaf87021cebf385a">&#9670;&#160;</a></span>write()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -450,7 +461,7 @@ Protected Member Functions</h2></td></tr>
         <tr>
           <td class="memname">virtual size_t log4cxx::helpers::Socket::write </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1ByteBuffer.html">ByteBuffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classlog4cxx_1_1helpers_1_1ByteBuffer.html">ByteBuffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -460,6 +471,8 @@ Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Send the bytes of <code>data</code> to the remote system. </p>
 
 </div>
 </div>
