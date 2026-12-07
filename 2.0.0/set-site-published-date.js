@@ -1,1 +1,1 @@
-document.getElementById('site-published-date').textContent = 'Mon Nov 23 2026';
+document.getElementById('site-published-date').textContent = 'Mon Dec 07 2026';

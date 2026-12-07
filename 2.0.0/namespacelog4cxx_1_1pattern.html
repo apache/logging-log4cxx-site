@@ -141,6 +141,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Format the event's color start information.  <a href="classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DatePatternConverter" id="r_DatePatternConverter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1pattern_1_1DatePatternConverter.html">DatePatternConverter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert and format a date or timestamp into a string.  <a href="classlog4cxx_1_1pattern_1_1DatePatternConverter.html#details">More...</a><br /></td></tr>
+<tr class="memitem:EncodingPatternConverter" id="r_EncodingPatternConverter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html">EncodingPatternConverter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats the output of a nested conversion pattern, replacing the characters that have a special meaning in the selected format.  <a href="classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FileDatePatternConverter" id="r_FileDatePatternConverter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1pattern_1_1FileDatePatternConverter.html">FileDatePatternConverter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats an date by delegating to <a class="el" href="classlog4cxx_1_1pattern_1_1DatePatternConverter.html" title="Convert and format a date or timestamp into a string.">DatePatternConverter</a>.  <a href="classlog4cxx_1_1pattern_1_1FileDatePatternConverter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FileLocationPatternConverter" id="r_FileLocationPatternConverter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classlog4cxx_1_1pattern_1_1FileLocationPatternConverter.html">FileLocationPatternConverter</a></td></tr>
@@ -202,6 +204,7 @@ Typedefs</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:afb2fd4c92aefcad8672b9138f278be07" id="r_afb2fd4c92aefcad8672b9138f278be07"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afb2fd4c92aefcad8672b9138f278be07">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1pattern_1_1DatePatternConverter.html">DatePatternConverter</a>)</td></tr>
+<tr class="memitem:aeda5c6659606a2f4c626bbe0cb4a2e2f" id="r_aeda5c6659606a2f4c626bbe0cb4a2e2f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeda5c6659606a2f4c626bbe0cb4a2e2f">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html">EncodingPatternConverter</a>)</td></tr>
 <tr class="memitem:afc56e2b6e4ca311b36dd2c9e798e7b71" id="r_afc56e2b6e4ca311b36dd2c9e798e7b71"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afc56e2b6e4ca311b36dd2c9e798e7b71">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1pattern_1_1FormattingInfo.html">FormattingInfo</a>)</td></tr>
 <tr class="memitem:a2fad04316e4c4616a3a40cc15920f751" id="r_a2fad04316e4c4616a3a40cc15920f751"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2fad04316e4c4616a3a40cc15920f751">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1pattern_1_1IntegerPatternConverter.html">IntegerPatternConverter</a>)</td></tr>
 <tr class="memitem:a35986ee877b4d8f91c8aa963f66ac3be" id="r_a35986ee877b4d8f91c8aa963f66ac3be"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a35986ee877b4d8f91c8aa963f66ac3be">LOG4CXX_PTR_DEF</a> (<a class="el" href="classlog4cxx_1_1pattern_1_1LoggingEventPatternConverter.html">LoggingEventPatternConverter</a>)</td></tr>
@@ -289,7 +292,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="afb2fd4c92aefcad8672b9138f278be07" name="afb2fd4c92aefcad8672b9138f278be07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afb2fd4c92aefcad8672b9138f278be07">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afb2fd4c92aefcad8672b9138f278be07">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -305,8 +308,25 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aeda5c6659606a2f4c626bbe0cb4a2e2f" name="aeda5c6659606a2f4c626bbe0cb4a2e2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeda5c6659606a2f4c626bbe0cb4a2e2f">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">log4cxx::pattern::LOG4CXX_PTR_DEF </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html">EncodingPatternConverter</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="afc56e2b6e4ca311b36dd2c9e798e7b71" name="afc56e2b6e4ca311b36dd2c9e798e7b71"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afc56e2b6e4ca311b36dd2c9e798e7b71">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afc56e2b6e4ca311b36dd2c9e798e7b71">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -323,7 +343,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a2fad04316e4c4616a3a40cc15920f751" name="a2fad04316e4c4616a3a40cc15920f751"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2fad04316e4c4616a3a40cc15920f751">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fad04316e4c4616a3a40cc15920f751">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -340,7 +360,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a35986ee877b4d8f91c8aa963f66ac3be" name="a35986ee877b4d8f91c8aa963f66ac3be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a35986ee877b4d8f91c8aa963f66ac3be">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a35986ee877b4d8f91c8aa963f66ac3be">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -357,7 +377,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a716fcb331afe8569b6b72587e2b17055" name="a716fcb331afe8569b6b72587e2b17055"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a716fcb331afe8569b6b72587e2b17055">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a716fcb331afe8569b6b72587e2b17055">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -374,7 +394,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a026695e13b7de19fd505c85bbb4173e1" name="a026695e13b7de19fd505c85bbb4173e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a026695e13b7de19fd505c85bbb4173e1">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a026695e13b7de19fd505c85bbb4173e1">&#9670;&#160;</a></span>LOG4CXX_PTR_DEF() <span class="overload">[7/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

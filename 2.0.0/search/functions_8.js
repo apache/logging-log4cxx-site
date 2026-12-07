@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['handlesthrowable_0',['handlesThrowable',['../classlog4cxx_1_1pattern_1_1LoggingEventPatternConverter.html#af5f46da7371a1ebb868375134ad83477',1,'log4cxx::pattern::LoggingEventPatternConverter::handlesThrowable()'],['../classlog4cxx_1_1pattern_1_1ThrowableInformationPatternConverter.html#ab8e37276c463422d49573f1796cfc472',1,'log4cxx::pattern::ThrowableInformationPatternConverter::handlesThrowable()']]],
+  ['handlesthrowable_0',['handlesThrowable',['../classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html#a89070aa6bff82fe3f61f1d909a9fbfa6',1,'log4cxx::pattern::EncodingPatternConverter::handlesThrowable()'],['../classlog4cxx_1_1pattern_1_1LoggingEventPatternConverter.html#af5f46da7371a1ebb868375134ad83477',1,'log4cxx::pattern::LoggingEventPatternConverter::handlesThrowable()'],['../classlog4cxx_1_1pattern_1_1ThrowableInformationPatternConverter.html#ab8e37276c463422d49573f1796cfc472',1,'log4cxx::pattern::ThrowableInformationPatternConverter::handlesThrowable()']]],
   ['has_5fvalue_1',['has_value',['../classlog4cxx_1_1Optional.html#a6fa440bc11aa21982a563ebf5657e128',1,'log4cxx::Optional']]],
   ['hasmoretokens_2',['hasMoreTokens',['../classlog4cxx_1_1helpers_1_1StringTokenizer.html#a2f13cd9dc08a6fe5f51f5aaab0deb646',1,'log4cxx::helpers::StringTokenizer']]],
   ['haspath_3',['hasPath',['../classlog4cxx_1_1File.html#aebf6fb1bafc6b1f399631d38eacf50bd',1,'log4cxx::File']]],
