@@ -130,6 +130,7 @@ var annotated_dup =
         [ "ColorEndPatternConverter", "classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html", "classlog4cxx_1_1pattern_1_1ColorEndPatternConverter" ],
         [ "ColorStartPatternConverter", "classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html", "classlog4cxx_1_1pattern_1_1ColorStartPatternConverter" ],
         [ "DatePatternConverter", "classlog4cxx_1_1pattern_1_1DatePatternConverter.html", "classlog4cxx_1_1pattern_1_1DatePatternConverter" ],
+        [ "EncodingPatternConverter", "classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html", "classlog4cxx_1_1pattern_1_1EncodingPatternConverter" ],
         [ "FileDatePatternConverter", "classlog4cxx_1_1pattern_1_1FileDatePatternConverter.html", null ],
         [ "FileLocationPatternConverter", "classlog4cxx_1_1pattern_1_1FileLocationPatternConverter.html", "classlog4cxx_1_1pattern_1_1FileLocationPatternConverter" ],
         [ "FormattingInfo", "classlog4cxx_1_1pattern_1_1FormattingInfo.html", "classlog4cxx_1_1pattern_1_1FormattingInfo" ],

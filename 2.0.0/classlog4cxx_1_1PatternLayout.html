@@ -214,10 +214,17 @@ Protected Member Functions</h2></td></tr>
 <tr>
 <th align="center"><b>Conversion Character</b></th><th align="center"><b>Effect</b></th></tr>
 <tr>
-<td align="center"><b>c</b></td><td><p class="starttd">Used to output the name of the logger generating the logging event. The <b>c</b> conversion specifier can be optionally followed by <em>precision specifier</em>, that is a decimal constant in brackets. </p>
-<p class="intertd">If a precision specifier is given, then only the corresponding number of right most components of the logger name will be printed. By default the logger name is printed in full. </p>
+<td align="center"><p class="starttd"><b>c</b></p>
+<p class="intertd"><b>logger</b></p>
+<p class="endtd"></p>
+</td><td><p class="starttd">Used to output the name of the logger generating the logging event. The <b>c</b> conversion specifier can be optionally followed by <em>precision specifier</em>, that is a decimal constant in brackets. </p>
+<p class="intertd">If a precision specifier is given, then only the corresponding number of right most components of the logger name will be printed. By default the logger name is printed in full. A negative precision specifier instead removes the corresponding number of left most components, unless the logger name does not have more components than that. </p>
 <p class="intertd"></p>
-<p class="intertd">For example, for the logger name "a.b.c" the pattern <b>c{2}</b> will output "b.c". </p>
+<p class="intertd">For example, for the logger name "a.b.c" the pattern <b>c{2}</b> will output "b.c" and the pattern <b>c{-2}</b> will output "c". </p>
+<p class="intertd"></p>
+<p class="intertd">The brackets can instead contain an <em>abbreviation pattern</em>, a dot separated list holding the number of characters to output from each component (<code>*</code> for all of them), optionally followed by a character to output in place of the removed characters. The last list item applies to the remaining components. The last component of the logger name is always output in full. </p>
+<p class="intertd"></p>
+<p class="intertd">For example, for the logger name "org.apache.logging.Foo" the pattern <b>c{1.}</b> will output "o.a.l.Foo" and the pattern <b>c{1.3~}</b> will output "o.apa~.log~.Foo". </p>
 <p class="endtd"></p>
 </td></tr>
 <tr>
@@ -231,8 +238,29 @@ Protected Member Functions</h2></td></tr>
 <p class="endtd"></p>
 </td></tr>
 <tr>
-<td align="center"><b>d</b></td><td><p class="starttd">Used to output the date of the logging event. The date conversion specifier may be followed by a set of braces containing a date and time pattern string compatible with java.text.SimpleDateFormat, <em>ABSOLUTE</em>, <em>DATE</em>, <em>ISO8601</em>, <em>UNIX</em> or <em>UNIX_MILLIS</em>. For example, <b>%d{HH:mm:ss,SSS}</b>, <b>%d{dd&#160;MMM&#160;yyyy&#160;HH:mm:ss,SSS}</b> or <b>%d{DATE}</b>. If no date format specifier is given then ISO8601 format is assumed. </p>
+<td align="center"><p class="starttd"><b>d</b></p>
+<p class="intertd"><b>date</b></p>
+<p class="endtd"></p>
+</td><td><p class="starttd">Used to output the date of the logging event. The date conversion specifier may be followed by a set of braces containing a date and time pattern string compatible with java.text.SimpleDateFormat, <em>ABSOLUTE</em>, <em>DATE</em>, <em>ISO8601</em>, <em>UNIX</em> or <em>UNIX_MILLIS</em>. For example, <b>%d{HH:mm:ss,SSS}</b>, <b>%d{dd&#160;MMM&#160;yyyy&#160;HH:mm:ss,SSS}</b> or <b>%d{DATE}</b>. If no date format specifier is given then ISO8601 format is assumed. </p>
+<p class="intertd">A date format specifier that contains a <b>%</b> character is passed to <a href="https://en.cppreference.com/w/cpp/chrono/c/strftime">strftime</a>, for example, <b>%d{%Y-%m-%d %H:%M:%S}</b>. </p>
+<p class="intertd"></p>
+<p class="intertd">The date is output in the local time zone unless the date format specifier is followed by a second set of braces containing a time zone, either <em>GMT</em> or an offset from GMT such as <em>GMT+10</em> or <em>GMT-05:30</em>. For example, <b>%d{ISO8601}{GMT}</b> outputs the date and time in UTC. </p>
+<p class="intertd"></p>
 <p class="intertd"><b>%d{UNIX}</b> outputs the number of seconds and <b>%d{UNIX_MILLIS}</b> the number of milliseconds elapsed since 1970-01-01T00:00:00Z (the Unix epoch). </p>
+<p class="endtd"></p>
+</td></tr>
+<tr>
+<td align="center"><p class="starttd"><b>enc</b></p>
+<p class="intertd"><b>encode</b></p>
+<p class="endtd"></p>
+</td><td><p class="starttd">Used to output the result of a nested conversion pattern after replacing the characters that have a special meaning in a selected format. The <b>enc</b> conversion specifier must be followed by a set of braces containing the nested conversion pattern and can be followed by a second set of braces containing the format name:</p><ul>
+<li><code>HTML</code> (the default) replaces carriage return and line feed characters with <code>\r</code> and <code>\n</code> and the characters <code>&amp;&lt;&gt;"'/&lt;/code&gt; with HTML character entity references.
+            - &lt;code&gt;XML&lt;/code&gt; replaces the characters &lt;code&gt;&amp;amp;&amp;lt;&amp;gt;"'</code>, tab, carriage return and line feed with XML entity or character references.</li>
+<li><code>JSON</code> replaces the characters that are not allowed in a JSON string with the escape sequences used by <a class="el" href="classlog4cxx_1_1JSONLayout.html" title="This layout outputs events in a JSON dictionary.">JSONLayout</a>.</li>
+<li><code>CRLF</code> replaces carriage return and line feed characters with <code>\r</code> and <code>\n</code>.</li>
+</ul>
+<p class="intertd"></p>
+<p class="intertd">For example, <b>%enc{%m}{CRLF}</b> outputs a message that contains line breaks on a single line, <b>%enc{[%t] %c %x %m}{CRLF}</b> also does that for the thread name, logger name and <a class="el" href="classlog4cxx_1_1NDC.html" title="A Nested Diagnostic Context, or NDC in short, is an instrument to distinguish interleaved log output ...">NDC</a>, and <b>{"message":"%%enc{%%m}{JSON}"}</b> outputs a valid JSON document. </p>
 <p class="endtd"></p>
 </td></tr>
 <tr>
@@ -317,6 +345,7 @@ Protected Member Functions</h2></td></tr>
 <tr>
 <td align="center"><b>%</b></td><td>The sequence %% outputs a single percent sign.</td></tr>
 </table>
+<p>The text in a set of braces following a conversion character can contain braces when each opening brace has a matching closing brace, as in <b>%enc{%d{HH:mm:ss} %m}{CRLF}</b>. </p>
 <p>By default the relevant information is output as is. However, with the aid of format modifiers it is possible to change the minimum field width, the maximum field width, justification and the end from which an oversized value is truncated. </p>
 <p>The optional format modifier is placed between the percent sign and the conversion character. </p>
 <p>The first optional format modifier is the <em>left justification flag</em> which is just the minus (-) character. Then comes the optional <em>minimum field width</em> modifier. This is a 1 to 3 decimal digit constant that represents the minimum number of characters to output. If the data item requires fewer characters, it is padded on either the left or the right until the minimum width is reached. The default is to pad on the left (right justify) but you can specify right padding with the left justification flag. The padding character is space. If the data item is larger than the minimum field width, the field is expanded to accommodate the data. The value is never truncated. </p>

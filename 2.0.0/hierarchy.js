@@ -118,6 +118,7 @@ var hierarchy =
           [ "log4cxx::pattern::ColorEndPatternConverter", "classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html", null ],
           [ "log4cxx::pattern::ColorStartPatternConverter", "classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html", null ],
           [ "log4cxx::pattern::DatePatternConverter", "classlog4cxx_1_1pattern_1_1DatePatternConverter.html", null ],
+          [ "log4cxx::pattern::EncodingPatternConverter", "classlog4cxx_1_1pattern_1_1EncodingPatternConverter.html", null ],
           [ "log4cxx::pattern::FileLocationPatternConverter", "classlog4cxx_1_1pattern_1_1FileLocationPatternConverter.html", null ],
           [ "log4cxx::pattern::FullLocationPatternConverter", "classlog4cxx_1_1pattern_1_1FullLocationPatternConverter.html", null ],
           [ "log4cxx::pattern::LevelPatternConverter", "classlog4cxx_1_1pattern_1_1LevelPatternConverter.html", null ],

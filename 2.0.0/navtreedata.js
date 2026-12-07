@@ -98,12 +98,12 @@ var NAVTREEINDEX =
 "classlog4cxx_1_1helpers_1_1ThreadUtility.html#ac365bada15712392d933ecf6d42dec1a",
 "classlog4cxx_1_1net_1_1SMTPAppender.html#a1dcb88d0133f3d1827866b642a6800c4",
 "classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#a8b60ba6de7cc3a29cc2507b02216de05",
-"classlog4cxx_1_1pattern_1_1PropertiesPatternConverter.html#a46c19ada7347d0508208d2d3e05fd83c",
-"classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a7cb7a1250a529a1b5cbedd8fed99268b",
-"classlog4cxx_1_1spi_1_1LoggerRepository.html#a9af2a7449eebb8136a4cbeaa41aac0cc",
-"dbappender_8h.html",
-"log4cxx-qt_2logger_8h.html",
-"namespacelog4cxx_1_1xml.html#af420738a279fb56cff87297ae2bcd2b0"
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html",
+"classlog4cxx_1_1rolling_1_1RollingPolicyBase.html#a1cb3648331fd223ca7a39e7c9feb195b",
+"classlog4cxx_1_1spi_1_1LoggerRepository.html#a3e9920aeb4b7dcee64f26b3aa69277c1",
+"cyclicbuffer_8h.html",
+"linelocationpatternconverter_8h_source.html",
+"namespacelog4cxx_1_1spi.html#aae6992e1b33222c26bdc1173b6aedc6c"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

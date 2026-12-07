@@ -4,6 +4,7 @@ var dir_5e0574ca792075d61026f042d0b321c8 =
     [ "colorendpatternconverter.h", "colorendpatternconverter_8h.html", "colorendpatternconverter_8h" ],
     [ "colorstartpatternconverter.h", "colorstartpatternconverter_8h.html", "colorstartpatternconverter_8h" ],
     [ "datepatternconverter.h", "datepatternconverter_8h.html", "datepatternconverter_8h" ],
+    [ "encodingpatternconverter.h", "encodingpatternconverter_8h.html", "encodingpatternconverter_8h" ],
     [ "filedatepatternconverter.h", "filedatepatternconverter_8h.html", "filedatepatternconverter_8h" ],
     [ "filelocationpatternconverter.h", "filelocationpatternconverter_8h.html", "filelocationpatternconverter_8h" ],
     [ "formattinginfo.h", "formattinginfo_8h.html", "formattinginfo_8h" ],
