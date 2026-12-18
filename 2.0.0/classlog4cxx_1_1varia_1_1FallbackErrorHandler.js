@@ -7,6 +7,7 @@ var classlog4cxx_1_1varia_1_1FallbackErrorHandler =
     [ "error", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#a36799928be383de10ac9b5126482aa5c", null ],
     [ "error", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#aacb7d6478775979cda8249ccd8c1b9e0", null ],
     [ "errorReported", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#a72450e19cc06f176e506a8e7931b6c76", null ],
+    [ "getAllBackupAppenders", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#aac4611cd1906d5b21bd706edac0c5591", null ],
     [ "setAppender", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#a396482cbb6e06c1eeca92177d07c168f", null ],
     [ "setBackupAppender", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#aa193cace73d9fb6b1a7870ea60d5f839", null ],
     [ "setLogger", "classlog4cxx_1_1varia_1_1FallbackErrorHandler.html#a69d8bbc93046e806a40167f1dc414499", null ]

@@ -7,7 +7,7 @@ var get =
     ] ],
     [ "Change Log", "changelog.html", [
       [ "Release History", "changelog.html#history", null ],
-      [ "Release 2.0.0 - 2026-XX-XX", "changelog.html#rel_2_0_0", null ],
+      [ "Release 2.0.0 - 2026-12-18", "changelog.html#rel_2_0_0", null ],
       [ "Release 1.8.0 - 2026-07-29", "changelog.html#rel_1_8_0", null ],
       [ "Release 1.7.0 - 2026-04-04", "changelog.html#rel_1_7_0", null ],
       [ "Release 1.6.1 - 2026-01-09", "changelog.html#rel_1_6_1", [

@@ -164,6 +164,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a396482cbb6e06c1eeca92177d07c168f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The appender to which this error handler is attached.  <br /></td></tr>
 <tr class="memitem:aa193cace73d9fb6b1a7870ea60d5f839" id="r_aa193cace73d9fb6b1a7870ea60d5f839"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa193cace73d9fb6b1a7870ea60d5f839">setBackupAppender</a> (const <a class="el" href="namespacelog4cxx.html#ab95263625ea65ffbeb4f814dea7c781a">AppenderPtr</a> &amp;backup) override</td></tr>
 <tr class="memdesc:aa193cace73d9fb6b1a7870ea60d5f839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the backup appender.  <br /></td></tr>
+<tr class="memitem:aac4611cd1906d5b21bd706edac0c5591" id="r_aac4611cd1906d5b21bd706edac0c5591"><td class="memItemLeft">AppenderList&#160;</td><td class="memItemRight"><a class="el" href="#aac4611cd1906d5b21bd706edac0c5591">getAllBackupAppenders</a> () const override</td></tr>
+<tr class="memdesc:aac4611cd1906d5b21bd706edac0c5591"><td class="mdescLeft">&#160;</td><td class="mdescRight">The appenders this handler uses to fallback upon in case of failure.  <br /></td></tr>
 <tr class="memitem:a72450e19cc06f176e506a8e7931b6c76" id="r_a72450e19cc06f176e506a8e7931b6c76"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a72450e19cc06f176e506a8e7931b6c76">errorReported</a> () const override</td></tr>
 <tr class="memdesc:a72450e19cc06f176e506a8e7931b6c76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Has an error been reported?  <br /></td></tr>
 <tr class="inherit_header pub_methods_classlog4cxx_1_1spi_1_1ErrorHandler"><td colspan="2">Public Member Functions inherited from <a class="el" href="classlog4cxx_1_1spi_1_1ErrorHandler.html">log4cxx::spi::ErrorHandler</a></td></tr>
@@ -442,6 +444,35 @@ Public Member Functions</h2></td></tr>
 <p>Has an error been reported? </p>
 
 <p>Reimplemented from <a class="el" href="classlog4cxx_1_1spi_1_1ErrorHandler.html#a83d96d2459735bbb45385e4173997c98">log4cxx::spi::ErrorHandler</a>.</p>
+
+</div>
+</div>
+<a id="aac4611cd1906d5b21bd706edac0c5591" name="aac4611cd1906d5b21bd706edac0c5591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac4611cd1906d5b21bd706edac0c5591">&#9670;&#160;</a></span>getAllBackupAppenders()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AppenderList log4cxx::varia::FallbackErrorHandler::getAllBackupAppenders </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The appenders this handler uses to fallback upon in case of failure. </p>
+
+<p>Reimplemented from <a class="el" href="classlog4cxx_1_1spi_1_1ErrorHandler.html#aed630e3482b757267eb455f1fd803d38">log4cxx::spi::ErrorHandler</a>.</p>
 
 </div>
 </div>

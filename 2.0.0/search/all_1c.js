@@ -42,7 +42,7 @@ var searchData=
   ['release_201_206_201_202026_2001_2009_39',['Release 1.6.1 - 2026-01-09',['../changelog.html#rel_1_6_1',1,'']]],
   ['release_201_207_200_202026_2004_2004_40',['Release 1.7.0 - 2026-04-04',['../changelog.html#rel_1_7_0',1,'']]],
   ['release_201_208_200_202026_2007_2029_41',['Release 1.8.0 - 2026-07-29',['../changelog.html#rel_1_8_0',1,'']]],
-  ['release_202_200_200_202026_20xx_20xx_42',['Release 2.0.0 - 2026-XX-XX',['../changelog.html#rel_2_0_0',1,'']]],
+  ['release_202_200_200_202026_2012_2018_42',['Release 2.0.0 - 2026-12-18',['../changelog.html#rel_2_0_0',1,'']]],
   ['release_20history_43',['Release History',['../changelog.html#history',1,'']]],
   ['releases_44',['Previous Releases',['../download.html#autotoc_md23',1,'']]],
   ['releases_45',['Official releases',['../community.html#artifacts',1,'']]],
