@@ -1,9 +1,5 @@
 var NAVTREEINDEX11 =
 {
-"classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#a8b60ba6de7cc3a29cc2507b02216de05":[7,2,0,0,6,2,1],
-"classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#ab00ee800e074ee6adbf2bda89b4cefa7":[7,1,0,0,6,2,3],
-"classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#ab00ee800e074ee6adbf2bda89b4cefa7":[7,2,0,0,6,2,3],
-"classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#aecec7acdaeda5f989758c9e7bf679197":[7,1,0,0,6,2,2],
 "classlog4cxx_1_1pattern_1_1ColorEndPatternConverter.html#aecec7acdaeda5f989758c9e7bf679197":[7,2,0,0,6,2,2],
 "classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html":[7,1,0,0,6,3],
 "classlog4cxx_1_1pattern_1_1ColorStartPatternConverter.html":[7,2,0,0,6,3],
@@ -249,5 +245,9 @@ var NAVTREEINDEX11 =
 "classlog4cxx_1_1pattern_1_1PatternConverter.html#ad7fef3278e7791db601b910e6b1bd253":[7,2,0,0,6,23,3],
 "classlog4cxx_1_1pattern_1_1PatternParser.html":[7,1,0,0,6,24],
 "classlog4cxx_1_1pattern_1_1PatternParser.html":[7,2,0,0,6,24],
-"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html":[7,1,0,0,6,25]
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html":[7,1,0,0,6,25],
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html":[7,2,0,0,6,25],
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html#a031cf2a6b3ef8bfc8474322f6f28bbb3":[7,1,0,0,6,25,3],
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html#a031cf2a6b3ef8bfc8474322f6f28bbb3":[7,2,0,0,6,25,3],
+"classlog4cxx_1_1pattern_1_1ProcessIdPatternConverter.html#a2ea082dc0184e9608be8359aff0a6c72":[7,1,0,0,6,25,0]
 };

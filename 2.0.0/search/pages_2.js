@@ -2,7 +2,7 @@ var searchData=
 [
   ['2_0',['2',['../concepts.html#pattern2',1,'Pattern 2'],['../configuration-files.html#properties-example-2',1,'Properties Example 2'],['../configuration-files.html#xml-example-2',1,'XML Example 2']]],
   ['2_200_200_1',['Download Apache Log4cxx 2.0.0',['../download.html#autotoc_md22',1,'']]],
-  ['2_200_200_202026_20xx_20xx_2',['Release 2.0.0 - 2026-XX-XX',['../changelog.html#rel_2_0_0',1,'']]],
+  ['2_200_200_202026_2012_2018_2',['Release 2.0.0 - 2026-12-18',['../changelog.html#rel_2_0_0',1,'']]],
   ['2_200_202024_2001_2001_3',['Release 1.2.0 - 2024-01-01',['../changelog.html#rel_1_2_0',1,'']]],
   ['2_202003_2008_2010_4',['Release 0.9.2 - 2003-08-10',['../changelog.html#rel_9_2',1,'']]],
   ['2003_2005_2031_5',['Release 0.0.1 - 2003-05-31',['../changelog.html#rel_0_1',1,'']]],
@@ -31,7 +31,7 @@ var searchData=
   ['2026_2001_2009_28',['Release 1.6.1 - 2026-01-09',['../changelog.html#rel_1_6_1',1,'']]],
   ['2026_2004_2004_29',['Release 1.7.0 - 2026-04-04',['../changelog.html#rel_1_7_0',1,'']]],
   ['2026_2007_2029_30',['Release 1.8.0 - 2026-07-29',['../changelog.html#rel_1_8_0',1,'']]],
-  ['2026_20xx_20xx_31',['Release 2.0.0 - 2026-XX-XX',['../changelog.html#rel_2_0_0',1,'']]],
+  ['2026_2012_2018_31',['Release 2.0.0 - 2026-12-18',['../changelog.html#rel_2_0_0',1,'']]],
   ['21_32',['21',['../changelog.html#rel_12_1',1,'Release 0.12.1 - 2021-09-21'],['../changelog.html#rel_1_3_0',1,'Release 1.3.0 - 2024-10-21']]],
   ['25_33',['Release 0.9.4 - 2003-10-25',['../changelog.html#rel_9_4',1,'']]],
   ['29_34',['Release 1.8.0 - 2026-07-29',['../changelog.html#rel_1_8_0',1,'']]]
