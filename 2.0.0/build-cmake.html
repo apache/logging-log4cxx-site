@@ -1,4 +1,4 @@
-<!-- HTML header for doxygen 1.8.13-->
+<!-- HTML header for doxygen-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -140,11 +140,11 @@ Supported options</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">LOG4CXX_CFSTRING=yes  </td><td class="markdownTableBodyNone">Enable CFString API methods, requires Mac OS/X CoreFoundation, choice of yes, no (default).  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">BUILD_TESTING=off  </td><td class="markdownTableBodyNone">Do not build tests. Tests are built by default  </td></tr>
+<td class="markdownTableBodyNone">BUILD_TESTING=off  </td><td class="markdownTableBodyNone">Do not build tests or examples. Tests and examples are built by default  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">BUILD_FUZZERS  </td><td class="markdownTableBodyNone">Enabled by default if <span class="tt">BUILD_TESTING=ON</span> and libFuzzer is found.  </td></tr>
+<td class="markdownTableBodyNone">BUILD_FUZZERS=off  </td><td class="markdownTableBodyNone">Enabled by default if <span class="tt">BUILD_TESTING=ON</span> and libFuzzer is found.  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">BUILD_SITE=OFF  </td><td class="markdownTableBodyNone">Set to <span class="tt">ON</span> to enable the project website build. Requires Doxygen.  </td></tr>
+<td class="markdownTableBodyNone">BUILD_SITE=off  </td><td class="markdownTableBodyNone">Set to <span class="tt">ON</span> to enable the project website build. Requires Doxygen.  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">BUILD_SHARED_LIBS=off  </td><td class="markdownTableBodyNone">Build Log4cxx as a static library. A dynamically linked Log4cxx library is built by default. Any compilation unit that includes a Log4cxx header must define LOG4CXX_STATIC.  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -154,9 +154,9 @@ Supported options</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">LOG4CXX_TEST_PROGRAM_PATH=path  </td><td class="markdownTableBodyNone">An extra path to prepend to the PATH for test programs. Log4cxx requires zip, sed, and grep on the PATH in order for the tests to work properly.  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">LOG4CXX_QT_SUPPORT=ON  </td><td class="markdownTableBodyNone">Enable QString API and <a class="el" href="namespacelog4cxx_1_1qt.html">log4cxx::qt</a> namespace methods, requires QtCore, choice of ON, OFF (default).  </td></tr>
+<td class="markdownTableBodyNone">LOG4CXX_QT_SUPPORT=on  </td><td class="markdownTableBodyNone">Enable QString API and <a class="el" href="namespacelog4cxx_1_1qt.html">log4cxx::qt</a> namespace methods, requires QtCore, choice of ON, OFF (default).  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">LOG4CXX_EVENTS_AT_EXIT=ON  </td><td class="markdownTableBodyNone">Prevent static data cleanup to allow event logging during application exit.  </td></tr>
+<td class="markdownTableBodyNone">LOG4CXX_EVENTS_AT_EXIT=on  </td><td class="markdownTableBodyNone">Prevent static data cleanup to allow event logging during application exit.  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">LOG4CXX_FORMAT_NAMESPACE=std  </td><td class="markdownTableBodyNone">Set LOG4CXX_FORMAT_NS=std when not provided in <a href="https://cmake.org/cmake/help/latest/command/target_compile_definitions.html">target_compile_definitions</a>. LOG4CXX_FORMAT_NS is used in <span class="tt">LOG4CXX_[level]_FMT</span> logging macros.  </td></tr>
 </table>
